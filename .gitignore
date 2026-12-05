@@ -20,3 +20,6 @@ Gerbers/
 Thumbs.db
 desktop.ini
 .DS_Store
+# Visual Studio / IDE folders
+.vs/
+.vscode/
