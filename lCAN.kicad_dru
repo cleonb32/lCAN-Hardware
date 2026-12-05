@@ -1,0 +1,20 @@
+(version 1)
+(rule "class 0:0"
+  (condition "A.NetClass == 'default' && B.NetClass == 'Default'")
+  (constraint clearance (min 0.1524mm)))
+
+(rule "class 1:1"
+  (condition "A.NetClass == '5 amp' && B.NetClass == '5 amp'")
+  (constraint clearance (min 0.3048mm)))
+
+(rule "class 2:2"
+  (condition "A.NetClass == 'vbat_plus' && B.NetClass == 'vbat_plus'")
+  (constraint clearance (min 0.3048mm)))
+
+(rule "class 3:3"
+  (condition "A.NetClass == '5v' && B.NetClass == '5v'")
+  (constraint clearance (min 0.1524mm)))
+
+(rule "class 4:4"
+  (condition "A.NetClass == 'V_relay' && B.NetClass == 'V_relay'")
+  (constraint clearance (min 0.3048mm)))

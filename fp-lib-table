@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "logic CAN_04_28_2025a")(type "KiCad")(uri "$(KIPRJMOD)/lCAN.pretty")(options "")(descr ""))
+)

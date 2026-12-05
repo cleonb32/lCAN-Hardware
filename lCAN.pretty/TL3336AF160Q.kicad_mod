@@ -1,0 +1,224 @@
+(footprint "TL3336AF160Q"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 4.246 0)
+		(layer "F.SilkS")
+		(uuid "4c6d43e5-09a0-495c-b2c8-63870d8fedeb")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TL3336AF160Q"
+		(at 0 5.646 0)
+		(layer "F.Fab")
+		(uuid "43da74fa-ea4c-41ee-8ffa-f1330d161175")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.e-switch.com/wp-content/uploads/2025/03/TL3336.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ad073df-ffc6-4b7b-a757-567299d235c8")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "E-Switch TL3336AF160Q right-angle (side-actuated) SMD tact switch, SPST-NO, 160gf, IP67, 1.90mm actuator. Align BRACKET FACE line with PCB edge."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a60d14af-2a46-4b78-a4f1-f2293c5b176f")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -3.55 -3.754)
+		(end 3.55 2.846)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c6fbd8b5-e932-4894-9857-29af8cccbb71")
+	)
+	(fp_rect
+		(start -1.75 -5.654)
+		(end 1.75 -3.754)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "85d16d91-e032-488f-b377-292f765dc40d")
+	)
+	(fp_line
+		(start -1 -2.854)
+		(end -0.3 -2.854)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa03d31f-c883-43f1-8e5f-6e7967a68e4c")
+	)
+	(fp_line
+		(start -6.5 -3.754)
+		(end 6.5 -3.754)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "dd118a37-c3f9-4ddd-bde2-925753b280ac")
+	)
+	(fp_text user "BRACKET FACE = PCB EDGE"
+		(at 0 -4.354 0)
+		(layer "Dwgs.User")
+		(uuid "38ab2c2f-ee37-4ad9-a32d-960a7fa122a5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.9 0)
+		(layer "F.Fab")
+		(uuid "a271a9e6-37eb-40a7-a3a1-a11f8368e41f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_line
+		(start -3.66 -1.355)
+		(end -3.66 1.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f3fb81f-a033-4906-bc11-f95d2028f1ed")
+	)
+	(fp_line
+		(start 3.66 -1.355)
+		(end 3.66 1.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a05cf531-247f-4156-a31d-888420778944")
+	)
+	(fp_line
+		(start -2.61 2.956)
+		(end 2.61 2.956)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e8fff1c1-10df-4aea-a319-ef4ee43e6180")
+	)
+	(fp_circle
+		(center 3.15 1.3)
+		(end 3.35 1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3dc1e2ff-cd36-4568-9a47-725604713276")
+	)
+	(fp_rect
+		(start -5.3 -5.9)
+		(end 5.3 3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "68792a55-d2ae-4975-8f3a-fff03772067f")
+	)
+	(pad "1" smd rect
+		(at 2.25 0)
+		(size 1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dd866633-90c3-4a8b-a14c-f92940680350")
+	)
+	(pad "2" smd rect
+		(at -2.25 0)
+		(size 1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "38ab4d39-e31b-4152-841e-b62a7a22858a")
+	)
+	(pad "" smd rect
+		(at -4.3 -2.255)
+		(size 1.5 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "574b5b2f-3881-47e6-98a1-3c18ad9b216d")
+	)
+	(pad "" smd rect
+		(at 4.3 -2.255)
+		(size 1.5 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "88fc11d6-03e8-4caf-930f-31cccbb7da77")
+	)
+	(pad "" smd rect
+		(at -4.3 2.35)
+		(size 1.5 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "32e479a8-de01-430b-9e4a-e57a29e16cfc")
+	)
+	(pad "" smd rect
+		(at 4.3 2.35)
+		(size 1.5 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5e302f70-a2d9-471a-a21c-22ffb82998f6")
+	)
+	(pad "" np_thru_hole rect
+		(at 0 -3.557)
+		(size 1.5 0.6)
+		(drill oval 1.5 0.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "83c91f56-6474-47ef-9fa0-51a2a48eded1")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lCAN.3dshapes/TL3336AF160Q.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

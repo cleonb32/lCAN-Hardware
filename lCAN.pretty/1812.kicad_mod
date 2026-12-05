@@ -1,0 +1,37 @@
+(footprint "1812" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**" (at -2.25 -1.95) (layer "F.SilkS")
+      (effects (font (size 0.93472 0.93472) (thickness 0.08128)) (justify left bottom))
+    (tstamp e523a12e-0545-4508-92a6-217da9941ee0)
+  )
+  (fp_text value "1812" (at -2.25 2.975) (layer "F.Fab")
+      (effects (font (size 0.93472 0.93472) (thickness 0.08128)) (justify left bottom))
+    (tstamp 698f2755-3d52-4b98-84b7-9273d57d7c19)
+  )
+  (fp_line (start -2.175 -1.525) (end 2.175 -1.525)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp d32b31f8-745c-42a7-962d-14c7d54595d0))
+  (fp_line (start 2.175 1.525) (end -2.175 1.525)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp 09fdc55f-6d0f-44d5-857b-0e88f7d64906))
+  (fp_poly
+    (pts
+      (xy -2.25 1.6)
+      (xy -1.65 1.6)
+      (xy -1.65 -1.6)
+      (xy -2.25 -1.6)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp f780ad7a-6c10-4154-8677-82120490851c))
+  (fp_poly
+    (pts
+      (xy 1.65 1.6)
+      (xy 2.25 1.6)
+      (xy 2.25 -1.6)
+      (xy 1.65 -1.6)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp 556f4e58-1e16-4620-a544-9f2fa49dac1b))
+  (pad "1" smd rect (at -2.05 0) (size 1.8 3.7) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 50c09f46-b201-4442-ac89-5cdb03510797))
+  (pad "2" smd rect (at 2.05 0) (size 1.8 3.7) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 8d47d14f-7474-4217-b594-c7a5025824a9))
+)

@@ -1,0 +1,95 @@
+(footprint "LED_1206" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (descr "<b>CHICAGO MINIATURE LAMP, INC.</b><p>\n7022X Series SMT LEDs 1206 Package Size")
+  (fp_text reference "REF**" (at -1.27 -1.27) (layer "F.SilkS")
+      (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+    (tstamp eab1f96f-295e-454a-a84f-4126f529da52)
+  )
+  (fp_text value "LED_1206" (at -1.27 2.54) (layer "F.Fab")
+      (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+    (tstamp 1a6f5b61-ddb4-4198-b38f-15fe42238758)
+  )
+  (fp_arc (start -0.55 -0.5) (mid 0 -0.743303) (end 0.55 -0.5)
+    (stroke (width 0.1016) (type solid)) (layer "F.SilkS") (tstamp 625b1dd8-0d3d-42fb-a32d-805b125bf6e3))
+  (fp_arc (start 0.55 0.5) (mid 0 0.743303) (end -0.55 0.5)
+    (stroke (width 0.1016) (type solid)) (layer "F.SilkS") (tstamp 5a53dbae-2c3b-442a-98ad-c3359c165721))
+  (fp_poly
+    (pts
+      (xy -0.1 0.1)
+      (xy 0.1 0.1)
+      (xy 0.1 -0.1)
+      (xy -0.1 -0.1)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp b0753819-67d2-4afd-9d2e-3c96f6becb85))
+  (fp_poly
+    (pts
+      (xy 0.45 0.7)
+      (xy 0.6 0.7)
+      (xy 0.6 0.45)
+      (xy 0.45 0.45)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 22eb726d-cc14-4c2b-8346-3cc35cddbf03))
+  (fp_line (start -1.55 -0.75) (end 1.55 -0.75)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp 14d924c1-7d82-4cb5-a9b6-a1e4cf2554c9))
+  (fp_line (start -1.55 0.75) (end -1.55 -0.75)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp 61ced4a6-9554-4874-a551-bf25f1ba07c5))
+  (fp_line (start 1.55 -0.75) (end 1.55 0.75)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp d7746f45-2d91-4b76-a96a-42a3785dc390))
+  (fp_line (start 1.55 0.75) (end -1.55 0.75)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp 98ce3a16-b3e2-42d1-82f7-3b2fb704a286))
+  (fp_arc (start -0.55 0.5) (mid -0.743303 0) (end -0.55 -0.5)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp 0f81038b-3697-4b90-a64b-0e65181790ec))
+  (fp_arc (start 0.55 -0.5) (mid 0.743303 0) (end 0.55 0.5)
+    (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp a2eb1fa9-3b2e-46b1-835b-50caff8c3092))
+  (fp_poly
+    (pts
+      (xy -0.9 -0.55)
+      (xy -0.8 -0.55)
+      (xy -0.8 -0.7)
+      (xy -0.9 -0.7)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp 835d4aa9-965c-4de2-9f80-0ae7776da525))
+  (fp_poly
+    (pts
+      (xy -0.9 0.7)
+      (xy -0.8 0.7)
+      (xy -0.8 -0.5)
+      (xy -0.9 -0.5)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp 8fc2a441-84db-4549-b020-2264abb4c3e7))
+  (fp_poly
+    (pts
+      (xy 0.45 0.7)
+      (xy 0.8 0.7)
+      (xy 0.8 0.45)
+      (xy 0.45 0.45)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp 44a4a695-3946-4de0-b7ab-5d2bb4c4dff3))
+  (fp_poly
+    (pts
+      (xy 0.8 -0.55)
+      (xy 0.9 -0.55)
+      (xy 0.9 -0.7)
+      (xy 0.8 -0.7)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp 5b4076b4-7b36-42c2-83f2-c66a7336d177))
+  (fp_poly
+    (pts
+      (xy 0.8 0.7)
+      (xy 0.9 0.7)
+      (xy 0.9 -0.5)
+      (xy 0.8 -0.5)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.Fab") (tstamp 03ad9398-f942-4f17-8431-773ac5f89555))
+  (pad "A" smd rect (at -1.422 0) (size 1.6 1.803) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 28077fa4-77d4-4c65-ab72-1cf98ab6517f))
+  (pad "C" smd rect (at 1.422 0) (size 1.6 1.803) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp eb43f0cf-721f-4d29-9be6-d89bd6b3059b))
+)

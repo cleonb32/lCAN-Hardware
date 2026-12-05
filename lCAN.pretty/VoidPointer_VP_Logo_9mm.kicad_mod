@@ -1,0 +1,92 @@
+(footprint "VoidPointer_VP_Logo_9mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.62721 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "af6aa120-e6b5-450d-bdf7-b844d8c30c78")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VoidPointer_VP_Logo_9mm"
+		(at 0 3.62721 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "232884b2-7e31-44c1-a101-87567e74ef0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "logic CAN_04_28_2025a:VoidPointer_VP_Logo_9mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f1401be1-8916-49a8-b797-e906587d9a69")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "244893f4-7d91-4e9d-ab8e-555b4ca1203e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Void Pointer Technology VP logo, front silkscreen, 9 mm wide"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c7859934-5206-461f-b834-d2e3e07df8c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_poly
+		(pts
+			(xy 3.6021 -2.6113) (xy 0.1700 -2.6272) (xy 0.1009 -2.5794) (xy -1.4398 0.0717) (xy -1.4398 0.1514) (xy -0.9085 1.1449) (xy -0.7757 1.0015) (xy 0.7279 -1.5115) (xy 3.0124 -1.5274) (xy 3.2940 -1.0174) (xy 2.9699 -0.5446) (xy 0.7013 -0.5339) (xy -1.2273 2.5369) (xy -1.2432 2.6272) (xy -0.0531 2.6219) (xy 1.2326 0.5127) (xy 3.5596 0.4861) (xy 4.5000 -1.0174) (xy 4.1972 -1.6284)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "5666d83c-3c3a-4d2e-96a2-0cc9dfc54994")
+	)
+	(fp_poly
+		(pts
+			(xy -4.4787 -2.6219) (xy -4.5000 -2.5741) (xy -3.6181 -0.9483) (xy -1.8117 2.5900) (xy -1.7426 2.6113) (xy -1.1263 1.6550) (xy -1.1157 1.5593) (xy -3.1133 -2.3934) (xy -3.2780 -2.6272)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "1fb9c371-2a68-4028-9625-da4cad46cb54")
+	)
+	(embedded_fonts no)
+)

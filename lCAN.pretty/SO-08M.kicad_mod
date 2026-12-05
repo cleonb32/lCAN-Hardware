@@ -1,0 +1,122 @@
+(footprint "SO-08M" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (descr "<B>Small Outline Medium Plastic Gull Wing</B><p>\n207-mil body, package type SM")
+  (fp_text reference "REF**" (at -2.667 2.54 90) (layer "F.SilkS")
+      (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+    (tstamp 0759218b-bd76-413c-91c6-c61a11f12abd)
+  )
+  (fp_text value "SO-08M" (at 3.937 2.54 90) (layer "F.Fab")
+      (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+    (tstamp 46a7fa6d-f6e4-4289-9f51-8cc050c546ad)
+  )
+  (fp_text user "SO8 Medium" (at -1.905 1.27) (layer "Cmts.User")
+      (effects (font (size 0.280416 0.280416) (thickness 0.024384)) (justify left bottom))
+    (tstamp 909218fa-d267-4bc6-b483-9c84ba2840a4)
+  )
+  (fp_text user "Microchip" (at -1.905 0.635) (layer "Cmts.User")
+      (effects (font (size 0.280416 0.280416) (thickness 0.024384)) (justify left bottom))
+    (tstamp cab2dc19-7a42-445c-a2d3-43bb6540b786)
+  )
+  (fp_line (start -2.4 1.93) (end -2.4 -2.43)
+    (stroke (width 0.2032) (type solid)) (layer "F.SilkS") (tstamp 41df0137-7e10-4787-8560-a080fea2a5be))
+  (fp_line (start -2.4 2.43) (end -2.4 1.93)
+    (stroke (width 0.2032) (type solid)) (layer "F.SilkS") (tstamp 9c129313-e998-41e0-95af-1efed2257544))
+  (fp_line (start 2.4 -2.43) (end 2.4 1.93)
+    (stroke (width 0.2032) (type solid)) (layer "F.SilkS") (tstamp 4c060584-c6cb-43c2-b1f0-166649ab66db))
+  (fp_line (start 2.4 1.93) (end -2.4 1.93)
+    (stroke (width 0.2032) (type solid)) (layer "F.SilkS") (tstamp 6dadf149-e4c4-4853-a9d2-76c521088d01))
+  (fp_line (start 2.4 1.93) (end 2.4 2.43)
+    (stroke (width 0.2032) (type solid)) (layer "F.SilkS") (tstamp 6bbcf27c-bbb7-41de-a998-b97fdd870c8f))
+  (fp_poly
+    (pts
+      (xy -2.1501 -2.5301)
+      (xy -1.6599 -2.5301)
+      (xy -1.6599 -4.05)
+      (xy -2.1501 -4.05)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 9ec8820f-6dc3-4022-a606-37d8ce480ad1))
+  (fp_poly
+    (pts
+      (xy -2.1501 4.05)
+      (xy -1.6599 4.05)
+      (xy -1.6599 2.5301)
+      (xy -2.1501 2.5301)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 45be1ef7-d395-41d2-af37-f8a5d44ab7d3))
+  (fp_poly
+    (pts
+      (xy -0.8801 -2.5301)
+      (xy -0.3899 -2.5301)
+      (xy -0.3899 -4.05)
+      (xy -0.8801 -4.05)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 40dc676b-e518-471f-965c-eac49ba12875))
+  (fp_poly
+    (pts
+      (xy -0.8801 4.05)
+      (xy -0.3899 4.05)
+      (xy -0.3899 2.5301)
+      (xy -0.8801 2.5301)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 4f1781d6-de71-4c0d-9f0e-e131334fb1ae))
+  (fp_poly
+    (pts
+      (xy 0.3899 -2.5301)
+      (xy 0.8801 -2.5301)
+      (xy 0.8801 -4.05)
+      (xy 0.3899 -4.05)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 2905e2a7-8a3e-4051-b6fb-165ce8e1f180))
+  (fp_poly
+    (pts
+      (xy 0.3899 4.05)
+      (xy 0.8801 4.05)
+      (xy 0.8801 2.5301)
+      (xy 0.3899 2.5301)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 57065f59-4a6c-428d-829d-874e0673062a))
+  (fp_poly
+    (pts
+      (xy 1.6599 -2.5301)
+      (xy 2.1501 -2.5301)
+      (xy 2.1501 -4.05)
+      (xy 1.6599 -4.05)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp c24e6958-5f1f-4534-a84f-cc6864bae8e0))
+  (fp_poly
+    (pts
+      (xy 1.6599 4.05)
+      (xy 2.1501 4.05)
+      (xy 2.1501 2.5301)
+      (xy 1.6599 2.5301)
+    )
+
+    (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp fd1438a1-254a-4307-b997-8bffd08fd198))
+  (fp_line (start -2.4 -2.43) (end 2.4 -2.43)
+    (stroke (width 0.2032) (type solid)) (layer "F.Fab") (tstamp d6324a93-5a03-4cc5-9335-9862351ae9bd))
+  (fp_line (start 2.4 2.43) (end -2.4 2.43)
+    (stroke (width 0.2032) (type solid)) (layer "F.Fab") (tstamp 11c7de21-d54d-4b30-927b-8b5bc1617f58))
+  (pad "1" smd rect (at -1.905 3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp c2687da0-75f0-4be3-8058-e5d9bee2a184))
+  (pad "2" smd rect (at -0.635 3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 0a2672fa-3957-4f22-a085-7fe6daf6baa5))
+  (pad "3" smd rect (at 0.635 3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 5d15cd4b-4fb0-4886-8d9b-38ab82544014))
+  (pad "4" smd rect (at 1.905 3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 803ac6aa-5069-46a4-980c-ca163b209df2))
+  (pad "5" smd rect (at 1.905 -3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 431f9527-1677-4abf-9f7a-9134c2749139))
+  (pad "6" smd rect (at 0.635 -3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 859df718-714c-4662-aca7-eb50c2d69c86))
+  (pad "7" smd rect (at -0.635 -3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 09bc6149-59a9-44b7-8c4c-71460a752f4b))
+  (pad "8" smd rect (at -1.905 -3.33) (size 0.6 2.2) (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp b6bcaa68-c80d-4e1f-a977-93f52165254a))
+)
