@@ -1226,273 +1226,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "logic CAN_04_28_2025a-eagle-import:5034800600"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -5.08 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -5.08 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "logic CAN_04_28_2025a:MOLEX_5034800600"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "5034800600_1_0"
-				(polyline
-					(pts
-						(xy -5.08 10.16) (xy -5.08 -12.7)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -12.7) (xy 5.08 -12.7)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 10.16) (xy -5.08 10.16)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -12.7) (xy 5.08 10.16)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -10.16 7.62 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 5.08 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 2.54 0)
-					(length 5.08)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 0 0)
-					(length 5.08)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -2.54 0)
-					(length 5.08)
-					(name "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -5.08 0)
-					(length 5.08)
-					(name "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -10.16 0)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -10.16 0)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "logic CAN_04_28_2025a-eagle-import:C-USC0603"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6734,17 +6467,6 @@
 		)
 		(uuid "bafddf8e-be38-46b6-a745-c8b9532dab04")
 	)
-	(text "k pull-up resistor on reset line"
-		(exclude_from_sim no)
-		(at 144.78 251.46 90)
-		(effects
-			(font
-				(size 1.778 1.5113)
-			)
-			(justify left bottom)
-		)
-		(uuid "d9dc28ad-0074-460d-8484-59fc94cc147e")
-	)
 	(text "Consider using: AS4C4M32SA-6TIN\n"
 		(exclude_from_sim no)
 		(at 334.772 196.342 0)
@@ -6897,12 +6619,6 @@
 		(uuid "75235c80-1246-4833-9519-13497cc5aaa1")
 	)
 	(junction
-		(at 149.86 256.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "765a22cd-4c92-43db-9d11-11c9f26714a5")
-	)
-	(junction
 		(at 345.44 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6981,6 +6697,12 @@
 		(uuid "d7ce0ea9-dd35-4f26-ba7c-27d41105281d")
 	)
 	(junction
+		(at 149.86 274.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d814cf5b-8f4e-444e-bc27-80aaddd3ec79")
+	)
+	(junction
 		(at 353.06 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7055,10 +6777,6 @@
 		(uuid "20a0522b-672f-4e01-a8e9-a2b306c8ace0")
 	)
 	(no_connect
-		(at 177.8 274.32)
-		(uuid "4e7013e4-3444-454d-a179-37537aeca3e0")
-	)
-	(no_connect
 		(at 236.22 160.02)
 		(uuid "697058a5-fce0-4491-8b0a-8d086259c852")
 	)
@@ -7076,6 +6794,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 274.32) (xy 149.86 274.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "004e2926-bed8-4e14-a5e9-3dae611e82e5")
+	)
+	(wire
+		(pts
 			(xy 109.22 96.52) (xy 116.84 96.52)
 		)
 		(stroke
@@ -7083,16 +6811,6 @@
 			(type solid)
 		)
 		(uuid "028ab598-0bca-4888-a12b-e4b38b2ec263")
-	)
-	(wire
-		(pts
-			(xy 177.8 269.24) (xy 121.92 269.24)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "02e1c68e-d4a9-48f8-9e2c-7d2d3df50600")
 	)
 	(wire
 		(pts
@@ -7163,6 +6881,16 @@
 			(type default)
 		)
 		(uuid "0f3d44f3-cd39-462c-9a6d-e177e15ae825")
+	)
+	(wire
+		(pts
+			(xy 161.29 266.7) (xy 116.84 266.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1114352f-b2d4-4bb8-914d-acf44c3324f8")
 	)
 	(wire
 		(pts
@@ -7316,16 +7044,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 256.54) (xy 146.05 256.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "2cc36ca2-5528-472b-8dab-6ffc3d412923")
-	)
-	(wire
-		(pts
 			(xy 345.44 124.46) (xy 335.28 124.46)
 		)
 		(stroke
@@ -7356,13 +7074,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 266.7) (xy 116.84 266.7)
+			(xy 149.86 264.16) (xy 149.86 274.32)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "336d9913-6a31-4186-aae2-eb1ab81c270e")
+		(uuid "33771aa4-b60f-4126-9128-f1d393d297fb")
 	)
 	(wire
 		(pts
@@ -7443,16 +7161,6 @@
 			(type solid)
 		)
 		(uuid "3c776524-1556-4712-b189-73e636135c5b")
-	)
-	(wire
-		(pts
-			(xy 177.8 264.16) (xy 143.51 264.16)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "3d46a169-db4b-461a-9366-b95c44d42b94")
 	)
 	(wire
 		(pts
@@ -7586,16 +7294,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 256.54) (xy 149.86 256.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "48bd7408-fc68-4985-97d1-f1721d85e9eb")
-	)
-	(wire
-		(pts
 			(xy 353.06 185.42) (xy 353.06 182.88)
 		)
 		(stroke
@@ -7723,6 +7421,16 @@
 			(type solid)
 		)
 		(uuid "52f59a94-0d7e-46b9-b560-49129400dc25")
+	)
+	(wire
+		(pts
+			(xy 149.86 250.19) (xy 149.86 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "536fa900-cd98-410c-9185-6defc8bf380a")
 	)
 	(wire
 		(pts
@@ -8046,13 +7754,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 261.62) (xy 170.18 261.62)
+			(xy 179.07 264.16) (xy 170.18 264.16)
 		)
 		(stroke
-			(width 0.1524)
-			(type solid)
+			(width 0)
+			(type default)
 		)
-		(uuid "73a8554a-4574-4843-a3e1-f975ee97ed1e")
+		(uuid "7263d267-61a1-41f4-a022-fdfa2602e887")
 	)
 	(wire
 		(pts
@@ -8163,6 +7871,26 @@
 			(type default)
 		)
 		(uuid "82e25dea-84a7-474d-a302-1d7809614ee7")
+	)
+	(wire
+		(pts
+			(xy 149.86 274.32) (xy 152.4 274.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "84852e49-4b3b-4c2b-8d97-00f0ba03433f")
+	)
+	(wire
+		(pts
+			(xy 152.4 271.78) (xy 134.62 271.78)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "84f216eb-3425-4627-96d7-83292b1f06bf")
 	)
 	(wire
 		(pts
@@ -8346,16 +8074,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 271.78) (xy 170.18 261.62)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "94b9964d-f95a-4784-8323-adff1997574a")
-	)
-	(wire
-		(pts
 			(xy 121.92 246.38) (xy 121.92 248.92)
 		)
 		(stroke
@@ -8416,6 +8134,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 261.62) (xy 170.18 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e1ac756-794c-4f83-9174-5d3992a95e10")
+	)
+	(wire
+		(pts
 			(xy 345.44 121.92) (xy 335.28 121.92)
 		)
 		(stroke
@@ -8433,6 +8161,16 @@
 			(type solid)
 		)
 		(uuid "9e76de39-36ee-4495-8f04-87fc07d7b6de")
+	)
+	(wire
+		(pts
+			(xy 179.07 269.24) (xy 157.48 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0e01408-bb84-441a-921f-5559f4525510")
 	)
 	(wire
 		(pts
@@ -8543,16 +8281,6 @@
 			(type solid)
 		)
 		(uuid "ab5442e1-52d1-4958-9f27-cd36e89e7b1c")
-	)
-	(wire
-		(pts
-			(xy 177.8 259.08) (xy 170.18 259.08)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "abe17459-aa0a-4f7f-a01d-c5155f4a4918")
 	)
 	(wire
 		(pts
@@ -8673,6 +8401,16 @@
 			(type solid)
 		)
 		(uuid "b70c2d04-10d5-4138-8190-be98e5d27bd9")
+	)
+	(wire
+		(pts
+			(xy 170.18 261.62) (xy 170.18 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba164a09-926a-4496-93d1-e28f26eb4305")
 	)
 	(wire
 		(pts
@@ -8836,6 +8574,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 269.24) (xy 121.92 269.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cb3cff6f-2412-4f00-8806-686cb1620501")
+	)
+	(wire
+		(pts
 			(xy 337.82 87.63) (xy 337.82 91.44)
 		)
 		(stroke
@@ -8846,23 +8594,13 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 236.22) (xy 149.86 241.3)
+			(xy 179.07 266.7) (xy 161.29 266.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ccd79453-8262-4fa8-867d-3e5e265c32d7")
-	)
-	(wire
-		(pts
-			(xy 149.86 251.46) (xy 149.86 256.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "cdd048a5-f8be-4d6c-a97d-1a3b4fd124be")
+		(uuid "cf98d38c-ab4d-411d-aea9-61a730f3ccf1")
 	)
 	(wire
 		(pts
@@ -9033,6 +8771,16 @@
 			(type solid)
 		)
 		(uuid "db265db7-8476-4d0d-9c87-b101ff7b1ed0")
+	)
+	(wire
+		(pts
+			(xy 179.07 274.32) (xy 152.4 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db677341-4f8b-4d40-8c25-2adaafe791e2")
 	)
 	(wire
 		(pts
@@ -9233,6 +8981,16 @@
 			(type solid)
 		)
 		(uuid "ea5a08f7-c4fd-4f41-8f1a-60decf63bedc")
+	)
+	(wire
+		(pts
+			(xy 179.07 271.78) (xy 152.4 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae4f9e4-cdfc-44ab-b141-2460d1e1f400")
 	)
 	(wire
 		(pts
@@ -9443,6 +9201,16 @@
 			(type default)
 		)
 		(uuid "ff27a106-5d84-48cd-8662-652552ab913d")
+	)
+	(wire
+		(pts
+			(xy 170.18 264.16) (xy 170.18 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff824fa3-c7f3-4327-8bac-7e15e59506f4")
 	)
 	(wire
 		(pts
@@ -11056,7 +10824,7 @@
 	)
 	(global_label "TOUCH_INT"
 		(shape bidirectional)
-		(at 143.51 264.16 180)
+		(at 134.62 271.78 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11066,7 +10834,7 @@
 		)
 		(uuid "ddf07d47-be5d-4e35-8801-d3ce7e178d3a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.598 264.16 0)
+			(at 120.708 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11224,7 +10992,7 @@
 	)
 	(global_label "TOUCH_RESET"
 		(shape bidirectional)
-		(at 146.05 256.54 180)
+		(at 135.89 274.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11234,7 +11002,7 @@
 		)
 		(uuid "f15dab02-d285-4a0b-a036-72f18283f04d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.3525 256.54 0)
+			(at 119.1925 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12438,7 +12206,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:+3V3")
-		(at 149.86 233.68 0)
+		(at 149.86 247.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12448,7 +12216,7 @@
 		(dnp no)
 		(uuid "1c5dc0ac-cc78-4b8f-89e0-bdcc2d459317")
 		(property "Reference" "#+3V049"
-			(at 149.86 233.68 0)
+			(at 149.86 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12459,7 +12227,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 147.32 238.76 90)
+			(at 147.32 252.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12470,7 +12238,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 233.68 0)
+			(at 149.86 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12481,7 +12249,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 233.68 0)
+			(at 149.86 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12492,7 +12260,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 233.68 0)
+			(at 149.86 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13444,7 +13212,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
-		(at 149.86 246.38 270)
+		(at 149.86 259.08 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13454,7 +13222,7 @@
 		(dnp no)
 		(uuid "312c559b-4984-42fd-9907-f06528ad0403")
 		(property "Reference" "R137"
-			(at 151.6126 249.428 0)
+			(at 145.034 256.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13465,7 +13233,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 151.384 238.252 0)
+			(at 151.892 257.048 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13476,7 +13244,7 @@
 			)
 		)
 		(property "Footprint" "logic CAN_04_28_2025a:R0603"
-			(at 149.86 246.38 0)
+			(at 149.86 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13487,7 +13255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 246.38 0)
+			(at 149.86 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13498,7 +13266,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 246.38 0)
+			(at 149.86 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18027,6 +17795,83 @@
 		)
 	)
 	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
+		(at 170.18 280.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "769ee567-53c4-4fa3-9466-05cf362f8774")
+		(property "Reference" "#SUPPLY0119"
+			(at 170.18 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.275 283.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5806d47f-88a9-49c7-a291-5a702a17175f")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/cd3f3a8b-81f7-41e3-84fc-beed5c7cb4d4"
+					(reference "#SUPPLY0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:XF2-40?15-1F")
 		(at 238.76 144.78 0)
 		(unit 33)
@@ -21897,83 +21742,6 @@
 		)
 	)
 	(symbol
-		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
-		(at 170.18 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da6a449c-94a0-432d-8176-6dc595bded9e")
-		(property "Reference" "#SUPPLY0110"
-			(at 170.18 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 168.275 277.495 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 274.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d9226c2-6d70-485d-b03b-0bfd79583b00")
-		)
-		(instances
-			(project "lCAN"
-				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/cd3f3a8b-81f7-41e3-84fc-beed5c7cb4d4"
-					(reference "#SUPPLY0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:XF2-40?15-1F")
 		(at 238.76 154.94 0)
 		(unit 37)
@@ -23096,104 +22864,6 @@
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/cd3f3a8b-81f7-41e3-84fc-beed5c7cb4d4"
 					(reference "J14")
 					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "logic CAN_04_28_2025a-eagle-import:5034800600")
-		(at 187.96 264.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f94d8f2a-488a-488e-b0b4-af91c7fef868")
-		(property "Reference" "J13"
-			(at 182.88 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "5034800600"
-			(at 182.88 279.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "logic CAN_04_28_2025a:MOLEX_5034800600"
-			(at 187.96 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "66c5f399-8b66-4702-8103-97ab254edc87")
-		)
-		(pin "S2"
-			(uuid "3006497a-879d-4693-9ac3-a718f87822c9")
-		)
-		(pin "2"
-			(uuid "70a0440b-c8b5-475e-a556-b374e132f28f")
-		)
-		(pin "5"
-			(uuid "6a67acb6-0d46-4972-bcdb-1495db5fd285")
-		)
-		(pin "S1"
-			(uuid "a49e968f-adc4-4734-8110-7d94d2ec321b")
-		)
-		(pin "3"
-			(uuid "28efdf35-23a1-4935-bb94-0bc11a29fcd5")
-		)
-		(pin "6"
-			(uuid "535106dd-9f28-4522-84ca-49461b7d9b84")
-		)
-		(pin "1"
-			(uuid "1758a65d-c79c-4e6f-9860-75d75bf9e8cc")
-		)
-		(instances
-			(project "lCAN"
-				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/cd3f3a8b-81f7-41e3-84fc-beed5c7cb4d4"
-					(reference "J13")
-					(unit 1)
 				)
 			)
 		)

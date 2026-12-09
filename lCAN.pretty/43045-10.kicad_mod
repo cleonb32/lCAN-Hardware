@@ -50,4 +50,9 @@
   (pad "10" thru_hole roundrect (at -6 -3 90) (size 2.032 2.032) (drill 1.016) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.25)
     (chamfer_ratio 0.2928932188) (chamfer top_left top_right bottom_left bottom_right)
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp bed22e42-b25e-4183-acc8-5d6cbef49e5c))
+  (model "${KIPRJMOD}/lCAN.3dshapes/430451002.STEP"
+    (offset (xyz 6 -1 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz -90 -0 -0))
+  )
 )

@@ -44,4 +44,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 63048c79-c8a8-4cdb-a48a-f6511eb7a2a4))
   (pad "6" smd roundrect (at 0.96 -0.65) (size 1.19 0.4) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.125)
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 305947e8-05df-4080-8e9e-0f4f7fb44e4d))
+  (model "${KIPRJMOD}/lCAN.3dshapes/SOT65P210X110-6N.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

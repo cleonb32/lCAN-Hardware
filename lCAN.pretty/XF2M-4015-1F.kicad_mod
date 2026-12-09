@@ -867,4 +867,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 5456d6f3-8c1b-49ae-b5fd-69aa3644797d))
   (pad "M2" smd rect (at -1.36 11.4) (size 1.5 1.7) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp d566cff1-2588-4aba-bedc-203850ec9012))
+  (model "${KIPRJMOD}/lCAN.3dshapes/XF2M-4015-1F.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

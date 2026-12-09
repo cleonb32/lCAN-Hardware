@@ -18,4 +18,9 @@
     (stroke (width 0.127) (type solid)) (layer "F.SilkS") (tstamp 9293ed51-653a-4f12-9d66-75e27b7a9512))
   (pad "" np_thru_hole circle (at 0 -3.81) (size 2.54 2.54) (drill 2.54) (layers "*.Cu" "*.Mask") (tstamp 6a3b08cf-b9ef-4d70-b9cb-3ac949e84850))
   (pad "" np_thru_hole circle (at 0 3.56) (size 2.54 2.54) (drill 2.54) (layers "*.Cu" "*.Mask") (tstamp 9752860c-34c6-448b-b006-64a9ce6f24c2))
+  (model "${KIPRJMOD}/lCAN.3dshapes/SMFLPX.0.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

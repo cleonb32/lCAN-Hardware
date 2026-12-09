@@ -49,4 +49,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp a079e671-4f29-41ca-8390-5c110eab46a6))
   (pad "3" thru_hole oval (at 5.04 0 90) (size 4.2672 2.1336) (drill 1.4224) (layers "*.Cu" "*.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp d6e4f460-5265-4290-b9e6-166b3cf63704))
+  (model "${KIPRJMOD}/lCAN.3dshapes/MKDS-03.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

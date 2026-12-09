@@ -36,4 +36,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 0905670a-cbaf-40d1-b40b-7e1b6f2597fb))
   (pad "C" smd rect (at -1.45 0) (size 1.5 1.2) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp c9be2ce6-c3bd-44f1-b9f6-91c8933ee64c))
+  (model "${KIPRJMOD}/lCAN.3dshapes/SOD323-W.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

@@ -48,4 +48,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp d1a3028c-eafa-496e-9554-07794e70cf6e))
   (pad "C" smd rect (at -1.9 0) (size 1.4 1.4) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 1359aadb-9cbd-4023-a66f-0d768e5ba89e))
+  (model "${KIPRJMOD}/lCAN.3dshapes/SOD123.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

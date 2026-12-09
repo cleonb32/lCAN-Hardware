@@ -460,4 +460,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 6403668b-a147-4dd3-ae5f-ed384df1db75))
   (pad "208" smd roundrect (at -12.75 -14.67) (size 0.28 1.47) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.09)
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp f4d59f64-abb0-4bf1-a955-843863f6efa1))
+  (model "${KIPRJMOD}/lCAN.3dshapes/LQFP-208_28X28_.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

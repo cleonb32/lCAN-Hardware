@@ -12,4 +12,5 @@
   (lib (name "TUSB321RWBR")(type "KiCad")(uri "${KIPRJMOD}/symbols/TUSB321RWBR.kicad_sym")(options "")(descr "TI USB Type-C DRP CC controller"))
   (lib (name "USB4105-GF-A")(type "KiCad")(uri "${KIPRJMOD}/symbols/USB4105-GF-A.kicad_sym")(options "")(descr "GCT USB-C receptacle USB2.0"))
   (lib (name "TPD4E05U06DQAR")(type "KiCad")(uri "${KIPRJMOD}/symbols/TPD4E05U06DQAR.kicad_sym")(options "")(descr "TI 4-ch USB ESD protection"))
+  (lib (name "52271-0679")(type "KiCad")(uri "${KIPRJMOD}/symbols/52271-0679.kicad_sym")(options "")(descr "Molex 1.0 mm 6-pin FFC ZIF, bottom contact"))
 )

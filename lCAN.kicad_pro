@@ -999,7 +999,7 @@
         "uuid": "d06d6671-634f-4f77-9acc-26379ff44a7d"
       }
     ],
-    "used_designators": "R41,R117,#+3V12,#SUPPLY97",
+    "used_designators": "J17,R41,R117,#+3V12,#SUPPLY97,#SUPPLY119",
     "variants": []
   },
   "sheets": [

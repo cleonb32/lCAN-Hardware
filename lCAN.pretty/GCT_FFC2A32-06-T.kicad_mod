@@ -60,4 +60,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 17bd4c91-90c3-4586-be2d-d2f844abe418))
   (pad "S4" smd rect (at -2.25 -1.4 180) (size 0.8 1.5) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 65298f16-38e8-4c59-b3f5-794b1b2772a7))
+  (model "${KIPRJMOD}/lCAN.3dshapes/GCT_FFC2A32-06-T.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

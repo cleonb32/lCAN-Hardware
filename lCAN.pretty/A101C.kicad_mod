@@ -34,4 +34,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp b48657e3-06e3-401b-bbf8-62c30db79bc0))
   (pad "NO" thru_hole circle (at 8.5 -7.2) (size 1.95 1.95) (drill 1.3) (layers "*.Cu" "*.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp da5915b5-a8fa-4e4f-8610-d98efff770eb))
+  (model "${KIPRJMOD}/lCAN.3dshapes/A101C.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

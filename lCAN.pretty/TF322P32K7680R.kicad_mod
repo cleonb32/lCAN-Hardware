@@ -16,4 +16,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp c3644783-7bf3-4fa1-9b26-649d24cb3126))
   (pad "2" smd rect (at 1.39 0) (size 1 1.8) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp d4f50ea5-cfbe-44ff-8d65-5b3d3542a1b5))
+  (model "${KIPRJMOD}/lCAN.3dshapes/TF322P32K7680R.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

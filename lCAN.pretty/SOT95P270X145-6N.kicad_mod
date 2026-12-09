@@ -90,4 +90,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp e1511d35-9482-49af-83cc-e3292a7098b3))
   (pad "6" smd rect (at 1.2954 -0.9398) (size 1.3208 0.5588) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 1d1c1160-aa93-4e29-bfc3-03c476e598d5))
+  (model "${KIPRJMOD}/lCAN.3dshapes/SOT95P270X145-6N.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

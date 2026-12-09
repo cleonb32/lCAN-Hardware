@@ -118,4 +118,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 72cb8ea4-4793-4aff-92fe-d3be691db94e))
   (pad "PAD@9" thru_hole rect (at 8.148 -4.973) (size 0.9064 0.9064) (drill 0.5) (layers "*.Cu" "*.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 0bae852f-c97e-40b2-8ae9-539860016fe4))
+  (model "${KIPRJMOD}/lCAN.3dshapes/ATWILC1000-MR110PB.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

@@ -26,4 +26,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp d88c26b0-7262-45d8-b877-c9c6b1d63d6b))
   (pad "-" smd rect (at -5.08 0) (size 1.1 2) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp da342ccd-9eda-472e-96f1-64281072ddc8))
+  (model "${KIPRJMOD}/lCAN.3dshapes/MS421R_IV03E.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

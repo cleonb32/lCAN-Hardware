@@ -23,4 +23,9 @@
   (pad "-" thru_hole roundrect (at -3.8 0) (size 2.159 2.159) (drill 0.9144) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.25)
     (chamfer_ratio 0.2928932188) (chamfer top_left top_right bottom_left bottom_right)
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 97db7d3f-48e5-4552-a5b5-f0346c2ecf7e))
+  (model "${KIPRJMOD}/lCAN.3dshapes/WST-1205S.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

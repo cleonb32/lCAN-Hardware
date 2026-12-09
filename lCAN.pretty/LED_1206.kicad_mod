@@ -92,4 +92,9 @@
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp 28077fa4-77d4-4c65-ab72-1cf98ab6517f))
   (pad "C" smd rect (at 1.422 0) (size 1.6 1.803) (layers "F.Cu" "F.Paste" "F.Mask")
     (solder_mask_margin 0.1016) (thermal_bridge_angle 0) (tstamp eb43f0cf-721f-4d29-9be6-d89bd6b3059b))
+  (model "${KIPRJMOD}/lCAN.3dshapes/LED_1206.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )
