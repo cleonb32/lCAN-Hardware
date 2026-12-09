@@ -16027,16 +16027,6 @@
 	)
 	(wire
 		(pts
-			(xy 777.24 539.75) (xy 793.75 539.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25a703fa-4ab2-4e19-b24e-0a9e0961ae17")
-	)
-	(wire
-		(pts
 			(xy 880.11 683.26) (xy 880.11 685.8)
 		)
 		(stroke
@@ -23344,30 +23334,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "TOUCH_PWR"
-		(shape input)
-		(at 793.75 539.75 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "19895d0e-8a61-46cd-b800-76f0ba71b11b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 807.9233 539.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
