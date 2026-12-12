@@ -13921,6 +13921,17 @@
 		)
 		(uuid "4ee97c55-c93f-4e3d-ae5e-d28963efc880")
 	)
+	(text "RS485 fail-safe bias: A pulled up, B pulled down (idle A>B ~+0.44 V with 120R term)"
+		(exclude_from_sim no)
+		(at 980.44 284.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f40f1c3-1235-4197-b4d9-7da406ae6b45")
+	)
 	(text "STM32H7"
 		(exclude_from_sim no)
 		(at 698.5 396.24 0)
@@ -17167,6 +17178,16 @@
 	)
 	(wire
 		(pts
+			(xy 980.44 289.56) (xy 990.6 289.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "502e0729-7b6f-4ae1-89e7-2a2035bf36f8")
+	)
+	(wire
+		(pts
 			(xy 947.42 422.91) (xy 958.85 422.91)
 		)
 		(stroke
@@ -19405,6 +19426,16 @@
 		)
 		(uuid "a0491505-c2ba-4d2e-88f0-d2d6545edfa0")
 	)
+	(wire
+		(pts
+			(xy 1000.76 297.18) (xy 1005.84 297.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a05b1e5a-cc97-4e2c-9921-92bd136cf5dc")
+	)
 	(polyline
 		(pts
 			(xy 111.76 238.76) (xy 200.66 238.76)
@@ -19704,6 +19735,16 @@
 			(type default)
 		)
 		(uuid "a9dd15d2-245d-419a-9079-b73fbebd3ee8")
+	)
+	(wire
+		(pts
+			(xy 980.44 297.18) (xy 990.6 297.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a9e1eafe-bc1b-4957-8962-e67037ecfb43")
 	)
 	(wire
 		(pts
@@ -20964,6 +21005,16 @@
 			(type solid)
 		)
 		(uuid "de88993f-23ee-46f7-891d-4e807b08da04")
+	)
+	(wire
+		(pts
+			(xy 1000.76 289.56) (xy 1005.84 289.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "de9a7138-d7cc-4134-a652-cff3ad4d469a")
 	)
 	(wire
 		(pts
@@ -22795,6 +22846,16 @@
 		)
 		(uuid "ba563bb3-d7ea-49e8-9793-bac9dbcb2a3a")
 	)
+	(label "RS485_B"
+		(at 980.44 297.18 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb196142-0c3b-4af3-9cf0-ea1cb01cb917")
+	)
 	(label "UART_CTS"
 		(at 961.39 215.9 0)
 		(effects
@@ -22814,6 +22875,16 @@
 			(justify left bottom)
 		)
 		(uuid "c3d3ab36-5a51-4cb2-a24c-49931cb31bdb")
+	)
+	(label "RS485_A"
+		(at 980.44 289.56 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4d538f7-2f7d-4c02-b5da-6c4685168ec6")
 	)
 	(label "SD_CARD_PWR"
 		(at 394.97 251.46 180)
@@ -27337,6 +27408,87 @@
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
+		(at 995.68 289.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a0d3884-65eb-4398-ab33-b4bcca299fce")
+		(property "Reference" "R172"
+			(at 993.14 287.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "390"
+			(at 993.14 293.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:R0603"
+			(at 995.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 995.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RS485 fail-safe bias"
+			(at 995.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64fcbd25-5be0-48e7-bfc5-9567061a7903")
+		)
+		(pin "2"
+			(uuid "9d5ae4a8-79a0-4b7f-b896-5f2f123684d1")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "R172")
 					(unit 1)
 				)
 			)
@@ -35904,6 +36056,84 @@
 		)
 	)
 	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:+3V3")
+		(at 1005.84 287.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afaf926b-ecbd-4d35-9452-e7b2169a4d9c")
+		(property "Reference" "#+3V301"
+			(at 1005.84 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 1007.872 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 1005.84 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1005.84 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1005.84 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db86edc6-5169-4389-af4b-ce0403b4d22b")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "#+3V301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
 		(at 518.16 223.52 180)
 		(unit 1)
@@ -39214,6 +39444,87 @@
 		)
 	)
 	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
+		(at 995.68 297.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd4172de-c4eb-461a-84e6-40dc765aa5d5")
+		(property "Reference" "R173"
+			(at 993.14 295.402 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "390"
+			(at 993.14 300.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:R0603"
+			(at 995.68 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 995.68 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RS485 fail-safe bias"
+			(at 995.68 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7805a936-f2f8-4997-8177-4fb2ae860a89")
+		)
+		(pin "2"
+			(uuid "fd32f53d-b9ef-407f-b293-9226b32fb78b")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "R173")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 853.44 699.77 0)
 		(unit 1)
@@ -40629,6 +40940,84 @@
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
 					(reference "#+3V015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
+		(at 1005.84 299.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e18db990-0214-4e12-be70-9e09e19fe16f")
+		(property "Reference" "#SUPPLY322"
+			(at 1005.84 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 1003.935 302.895 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 1005.84 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1005.84 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1005.84 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32750ef1-da38-40fb-884d-a91222cfc969")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "#SUPPLY322")
 					(unit 1)
 				)
 			)
