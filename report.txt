@@ -1,0 +1,660 @@
+Annotated +3V3 as #+3V01.
+Annotated +3V3 as #+3V02.
+Annotated +3V3 as #+3V03.
+Annotated +3V3 as #+3V04.
+Annotated +3V3 as #+3V05.
+Annotated +3V3 as #+3V06.
+Annotated +3V3 as #+3V07.
+Annotated +3V3 as #+3V08.
+Annotated +3V3 as #+3V09.
+Annotated +3V3 as #+3V010.
+Annotated +3V3 as #+3V011.
+Annotated +3V3 as #+3V012.
+Annotated +3V3 as #+3V013.
+Annotated +3V3 as #+3V014.
+Annotated +3V3 as #+3V015.
+Annotated +3V3 as #+3V016.
+Annotated +3V3 as #+3V017.
+Annotated +3V3 as #+3V018.
+Annotated +3V3 as #+3V019.
+Annotated +3V3 as #+3V020.
+Annotated +3V3 as #+3V021.
+Annotated +3V3 as #+3V022.
+Annotated +3V3 as #+3V023.
+Annotated +3V3 as #+3V024.
+Annotated +3V3 as #+3V025.
+Annotated +3V3 as #+3V026.
+Annotated +3V3 as #+3V027.
+Annotated +3V3 as #+3V028.
+Annotated +3V3 as #+3V029.
+Annotated +3V3 as #+3V030.
+Annotated +3V3 as #+3V031.
+Annotated +3V3 as #+3V032.
+Annotated +3V3 as #+3V033.
+Annotated +3V3 as #+3V034.
+Annotated +3V3 as #+3V035.
+Annotated +3V3 as #+3V036.
+Annotated +3V3 as #+3V037.
+Annotated +3V3 as #+3V038.
+Annotated +3V3 as #+3V039.
+Annotated +3V3 as #+3V040.
+Annotated +3V3 as #+3V041.
+Annotated +3V3 as #+3V042.
+Annotated +3V3 as #+3V043.
+Annotated +3V3 as #+3V044.
+Annotated +3V3 as #+3V045.
+Annotated +3V3 as #+3V046.
+Annotated +3V3 as #+3V047.
+Annotated +3V3 as #+3V048.
+Annotated +3V3 as #+3V049.
+Annotated +3V3 as #+3V050.
+Annotated +3V3 as #+3V051.
+Annotated +3V3 as #+3V052.
+Annotated +3V3 as #+3V053.
+Annotated +3V3 as #+3V054.
+Annotated +3V3 as #+3V055.
+Annotated +3V3 as #+3V056.
+Annotated +3V3 as #+3V057.
+Annotated +3V3 as #+3V058.
+Annotated +3V3 as #+3V059.
+Annotated +3V3 as #+3V060.
+Annotated +3V3 as #+3V061.
+Annotated +3V3 as #+3V062.
+Annotated +3V3 as #+3V063.
+Annotated FRAME_D_L (unit B) as #FRAME1B.
+Annotated FRAME_E_L (unit B) as #FRAME2B.
+Annotated DINA3_L (unit B) as #FRAME3B.
+Annotated DINA3_L (unit A) as #FRAME3A.
+Annotated DINA3_L (unit B) as #FRAME4B.
+Annotated DINA3_L (unit B) as #FRAME5B.
+Annotated DINA3_L (unit A) as #FRAME4A.
+Annotated DINA3_L (unit B) as #FRAME6B.
+Annotated VCC as #P+01.
+Annotated VCC as #P+02.
+Annotated VCC as #P+03.
+Annotated VCC as #P+04.
+Annotated VCC as #P+05.
+Annotated VCC as #P+06.
+Annotated VCC as #P+07.
+Annotated VCC as #P+08.
+Annotated VCC as #P+09.
+Annotated +5V as #P+010.
+Annotated +5V as #P+011.
+Annotated +5V as #P+012.
+Annotated +5V as #P+013.
+Annotated +5V as #P+014.
+Annotated VCC as #P+015.
+Annotated +5V as #P+016.
+Annotated +5V as #P+017.
+Annotated VCC as #P+018.
+Annotated GND as #SUPPLY01.
+Annotated GND as #SUPPLY02.
+Annotated GND as #SUPPLY03.
+Annotated GND as #SUPPLY04.
+Annotated GND as #SUPPLY05.
+Annotated GND as #SUPPLY06.
+Annotated GND as #SUPPLY07.
+Annotated GND as #SUPPLY08.
+Annotated GND as #SUPPLY09.
+Annotated GND as #SUPPLY010.
+Annotated GND as #SUPPLY011.
+Annotated GND as #SUPPLY012.
+Annotated GND as #SUPPLY013.
+Annotated GND as #SUPPLY014.
+Annotated GND as #SUPPLY015.
+Annotated GND as #SUPPLY016.
+Annotated GND as #SUPPLY017.
+Annotated GND as #SUPPLY018.
+Annotated GND as #SUPPLY019.
+Annotated GND as #SUPPLY020.
+Annotated GND as #SUPPLY021.
+Annotated GND as #SUPPLY022.
+Annotated GND as #SUPPLY023.
+Annotated GND as #SUPPLY024.
+Annotated GND as #SUPPLY025.
+Annotated GND as #SUPPLY026.
+Annotated GND as #SUPPLY027.
+Annotated GND as #SUPPLY028.
+Annotated GND as #SUPPLY029.
+Annotated GND as #SUPPLY030.
+Annotated GND as #SUPPLY031.
+Annotated GND as #SUPPLY032.
+Annotated GND as #SUPPLY033.
+Annotated GND as #SUPPLY034.
+Annotated GND as #SUPPLY035.
+Annotated GND as #SUPPLY036.
+Annotated GND as #SUPPLY037.
+Annotated GND as #SUPPLY038.
+Annotated GND as #SUPPLY039.
+Annotated GND as #SUPPLY040.
+Annotated GND as #SUPPLY041.
+Annotated GND as #SUPPLY042.
+Annotated GND as #SUPPLY043.
+Annotated GND as #SUPPLY044.
+Annotated GND as #SUPPLY045.
+Annotated GND as #SUPPLY046.
+Annotated GND as #SUPPLY047.
+Annotated GND as #SUPPLY048.
+Annotated GND as #SUPPLY049.
+Annotated GND as #SUPPLY050.
+Annotated GND as #SUPPLY051.
+Annotated GND as #SUPPLY052.
+Annotated GND as #SUPPLY053.
+Annotated GND as #SUPPLY054.
+Annotated GND as #SUPPLY055.
+Annotated GND as #SUPPLY056.
+Annotated GND as #SUPPLY057.
+Annotated GND as #SUPPLY058.
+Annotated GND as #SUPPLY059.
+Annotated GND as #SUPPLY060.
+Annotated GND as #SUPPLY061.
+Annotated GND as #SUPPLY062.
+Annotated GND as #SUPPLY063.
+Annotated GND as #SUPPLY064.
+Annotated GND as #SUPPLY065.
+Annotated GND as #SUPPLY066.
+Annotated GND as #SUPPLY067.
+Annotated GND as #SUPPLY068.
+Annotated GND as #SUPPLY069.
+Annotated GND as #SUPPLY070.
+Annotated GND as #SUPPLY071.
+Annotated GND as #SUPPLY072.
+Annotated GND as #SUPPLY073.
+Annotated GND as #SUPPLY074.
+Annotated GND as #SUPPLY075.
+Annotated GND as #SUPPLY076.
+Annotated GND as #SUPPLY077.
+Annotated GND as #SUPPLY078.
+Annotated GND as #SUPPLY079.
+Annotated GND as #SUPPLY080.
+Annotated GND as #SUPPLY081.
+Annotated GND as #SUPPLY082.
+Annotated GND as #SUPPLY083.
+Annotated GND as #SUPPLY084.
+Annotated GND as #SUPPLY085.
+Annotated GND as #SUPPLY086.
+Annotated GND as #SUPPLY087.
+Annotated GND as #SUPPLY088.
+Annotated GND as #SUPPLY089.
+Annotated GND as #SUPPLY090.
+Annotated GND as #SUPPLY091.
+Annotated GND as #SUPPLY092.
+Annotated GND as #SUPPLY093.
+Annotated GND as #SUPPLY094.
+Annotated GND as #SUPPLY095.
+Annotated GND as #SUPPLY096.
+Annotated GND as #SUPPLY097.
+Annotated GND as #SUPPLY098.
+Annotated GND as #SUPPLY099.
+Annotated GND as #SUPPLY0100.
+Annotated GND as #SUPPLY0101.
+Annotated GND as #SUPPLY0102.
+Annotated GND as #SUPPLY0103.
+Annotated GND as #SUPPLY0104.
+Annotated GND as #SUPPLY0105.
+Annotated GND as #SUPPLY0106.
+Annotated GND as #SUPPLY0107.
+Annotated GND as #SUPPLY0108.
+Annotated GND as #SUPPLY0109.
+Annotated GND as #SUPPLY0110.
+Annotated GND as #SUPPLY0111.
+Annotated GND as #SUPPLY0112.
+Annotated GND as #SUPPLY0113.
+Annotated GND as #SUPPLY0114.
+Annotated GND as #SUPPLY0115.
+Annotated GND as #SUPPLY0116.
+Annotated GND as #SUPPLY0117.
+Annotated GND as #SUPPLY0118.
+Annotated GND as #SUPPLY0119.
+Annotated GND as #SUPPLY0120.
+Annotated GND as #SUPPLY0121.
+Annotated GND as #SUPPLY0122.
+Annotated GND as #SUPPLY0123.
+Annotated GND as #SUPPLY0124.
+Annotated GND as #SUPPLY0125.
+Annotated GND as #SUPPLY0126.
+Annotated GND as #SUPPLY0127.
+Annotated GND as #SUPPLY0128.
+Annotated GND as #SUPPLY0129.
+Annotated GND as #SUPPLY0130.
+Annotated GND as #SUPPLY0131.
+Annotated GND as #SUPPLY0132.
+Annotated GND as #SUPPLY0133.
+Annotated GND as #SUPPLY0134.
+Annotated GND as #SUPPLY0135.
+Annotated GND as #SUPPLY0136.
+Annotated GND as #SUPPLY0137.
+Annotated MS621R II27E as BAT1.
+Annotated 1uF as C1.
+Annotated 1uF as C2.
+Annotated 1uF as C3.
+Annotated 10uF as C4.
+Annotated 10uF as C5.
+Annotated 10uF as C6.
+Annotated 10uF as C7.
+Annotated 100nF as C8.
+Annotated 100nF as C9.
+Annotated 10uF as C10.
+Annotated 100nF as C11.
+Annotated 1nF as C12.
+Annotated 100nF as C13.
+Annotated 100nF as C14.
+Annotated 1nF as C15.
+Annotated 100nF as C16.
+Annotated 100nF as C17.
+Annotated 100nF as C18.
+Annotated 1nF as C19.
+Annotated 100nF as C20.
+Annotated 100nF as C21.
+Annotated 1nF as C22.
+Annotated 100nF as C23.
+Annotated 1uF as C24.
+Annotated 100nF as C25.
+Annotated 100nF as C26.
+Annotated 100nF as C27.
+Annotated 100nF as C28.
+Annotated 10uF as C29.
+Annotated 100nF as C30.
+Annotated 10uF as C31.
+Annotated 0.01uF as C32.
+Annotated 100nF as C33.
+Annotated 100nF as C34.
+Annotated 100nF as C35.
+Annotated 100nF as C36.
+Annotated 15pF as C37.
+Annotated 15pF as C38.
+Annotated 100nF as C39.
+Annotated 100nF as C40.
+Annotated 100nF as C41.
+Annotated 100nF as C42.
+Annotated 100nF as C43.
+Annotated 100nF as C44.
+Annotated 100nF as C45.
+Annotated 100nF as C46.
+Annotated 100nF as C47.
+Annotated 100nF as C48.
+Annotated 100nF as C49.
+Annotated 100nF as C50.
+Annotated 100nF as C51.
+Annotated 100nF as C52.
+Annotated 100nF as C53.
+Annotated 100nF as C54.
+Annotated 100nF as C55.
+Annotated 100nF as C56.
+Annotated 100nF as C57.
+Annotated 1uF as C58.
+Annotated 1uF as C59.
+Annotated 100nF as C60.
+Annotated 2.2uF as C61.
+Annotated 2.2uF as C62.
+Annotated 10uF 25V X7R as C63.
+Annotated 100nF as C64.
+Annotated 100nF as C65.
+Annotated 10uF as C66.
+Annotated 10uF as C67.
+Annotated 10uF as C68.
+Annotated 100nF as C69.
+Annotated 100nF as C70.
+Annotated 100nF as C71.
+Annotated 100nF as C72.
+Annotated 10nF as C73.
+Annotated 1.5nF as C74.
+Annotated 470pF as C75.
+Annotated 1uF as C76.
+Annotated 100nF as C77.
+Annotated 100nF as C78.
+Annotated 100nF as C79.
+Annotated 100nF as C80.
+Annotated 100nF as C81.
+Annotated 100nF as C82.
+Annotated 100nF as C83.
+Annotated 100nF as C84.
+Annotated 100nF as C85.
+Annotated 100nF as C86.
+Annotated 100nF as C87.
+Annotated 100nF as C88.
+Annotated 100nF as C89.
+Annotated 100nF as C90.
+Annotated 1000uF 35V as C91.
+Annotated 10uF as C92.
+Annotated 47uF 10V as C93.
+Annotated 4.7uF as C94.
+Annotated 100nF as C95.
+Annotated 4.7uF as C96.
+Annotated 4.7uF as C97.
+Annotated 10uF as C98.
+Annotated 3.3V as D1.
+Annotated 3.3V as D2.
+Annotated 3.3V as D3.
+Annotated 3.3V as D4.
+Annotated 3.3V as D5.
+Annotated SMBJ30CA as D6.
+Annotated SMBJ30CA as D7.
+Annotated SMBJ30CA as D8.
+Annotated SMBJ30CA as D9.
+Annotated SMBJ30CA as D10.
+Annotated SMBJ30CA as D11.
+Annotated SMBJ30CA as D12.
+Annotated SMBJ30CA as D13.
+Annotated CD0603-T05C as D14.
+Annotated CD0603-T05C as D15.
+Annotated 4148 as D16.
+Annotated CPDUR5V0HE-HF as D17.
+Annotated SD107WS-7-F as D18.
+Annotated B360 (CDBB360-G) as D19.
+Annotated 30V 3W (1SMB3EZ30_R1_00001) as D20.
+Annotated B360 (CDBB360-G) as D21.
+Annotated PTC as F1.
+Annotated FerriteBead as FB1.
+Annotated (BBPY00160808121Y00) as FB2.
+Annotated 43045-10_S (unit A) as J1A.
+Annotated 43045-10_S (unit B) as J1B.
+Annotated 43045-10_S (unit C) as J1C.
+Annotated 43045-10_S (unit D) as J1D.
+Annotated 43045-10_S (unit E) as J1E.
+Annotated 43045-10_S (unit F) as J1F.
+Annotated 43045-10_S (unit G) as J1G.
+Annotated 43045-10_S (unit H) as J1H.
+Annotated 43045-10_S (unit I) as J1I.
+Annotated 43045-10_S (unit J) as J1J.
+Annotated Conn_01x06 as J2.
+Annotated MKDS-03 (unit C) as J3C.
+Annotated MKDS-03 (unit A) as J3A.
+Annotated MKDS-03 (unit B) as J3B.
+Annotated MKDS-03 (unit A) as J4A.
+Annotated MKDS-03 (unit B) as J4B.
+Annotated MKDS-03 (unit C) as J4C.
+Annotated MKDS-03 (unit A) as J5A.
+Annotated MKDS-03 (unit B) as J5B.
+Annotated MKDS-03 (unit A) as J6A.
+Annotated MKDS-03 (unit B) as J6B.
+Annotated MKDS-03 (unit C) as J5C.
+Annotated MKDS-03 (unit C) as J6C.
+Annotated HEADER_POS8_?43045-0800 as J7.
+Annotated MICROSD-HRS_DM3D as J8.
+Annotated 43045-04_S (unit A) as J9A.
+Annotated 43045-04_S (unit B) as J9B.
+Annotated 43045-04_S (unit C) as J9C.
+Annotated 43045-04_S (unit D) as J9D.
+Annotated 1993763 as J10.
+Annotated Conn_01x05_Pin as J11.
+Annotated USB4105-GF-A as J12.
+Annotated SI-50170 as J13.
+Annotated XF2M-4015-1A (unit A) as J14A.
+Annotated XF2M-4015-1A (unit B) as J14B.
+Annotated XF2M-4015-1A (unit C) as J14C.
+Annotated XF2M-4015-1A (unit D) as J14D.
+Annotated XF2M-4015-1A (unit E) as J14E.
+Annotated XF2M-4015-1A (unit F) as J14F.
+Annotated XF2M-4015-1A (unit G) as J14G.
+Annotated XF2M-4015-1A (unit H) as J14H.
+Annotated XF2M-4015-1A (unit I) as J14I.
+Annotated XF2M-4015-1A (unit J) as J14J.
+Annotated XF2M-4015-1A (unit K) as J14K.
+Annotated XF2M-4015-1A (unit L) as J14L.
+Annotated XF2M-4015-1A (unit M) as J14M.
+Annotated XF2M-4015-1A (unit N) as J14N.
+Annotated XF2M-4015-1A (unit O) as J14O.
+Annotated XF2M-4015-1A (unit P) as J14P.
+Annotated XF2M-4015-1A (unit Q) as J14Q.
+Annotated XF2M-4015-1A (unit R) as J14R.
+Annotated XF2M-4015-1A (unit S) as J14S.
+Annotated XF2M-4015-1A (unit T) as J14T.
+Annotated XF2M-4015-1A (unit U) as J14U.
+Annotated XF2M-4015-1A (unit V) as J14V.
+Annotated XF2M-4015-1A (unit W) as J14W.
+Annotated XF2M-4015-1A (unit X) as J14X.
+Annotated XF2M-4015-1A (unit Y) as J14Y.
+Annotated XF2M-4015-1A (unit Z) as J14Z.
+Annotated XF2M-4015-1A (unit AA) as J14AA.
+Annotated XF2M-4015-1A (unit AB) as J14AB.
+Annotated XF2M-4015-1A (unit AC) as J14AC.
+Annotated XF2M-4015-1A (unit AD) as J14AD.
+Annotated XF2M-4015-1A (unit AE) as J14AE.
+Annotated XF2M-4015-1A (unit AF) as J14AF.
+Annotated XF2M-4015-1A (unit AG) as J14AG.
+Annotated XF2M-4015-1A (unit AH) as J14AH.
+Annotated XF2M-4015-1A (unit AI) as J14AI.
+Annotated XF2M-4015-1A (unit AJ) as J14AJ.
+Annotated XF2M-4015-1A (unit AK) as J14AK.
+Annotated XF2M-4015-1A (unit AL) as J14AL.
+Annotated XF2M-4015-1A (unit AM) as J14AM.
+Annotated XF2M-4015-1A (unit AN) as J14AN.
+Annotated 52610-0671 as J15.
+Annotated A101C (unit A) as K1A.
+Annotated A101C (unit B) as K1B.
+Annotated A101C (unit A) as K2A.
+Annotated A101C (unit B) as K2B.
+Annotated A101C (unit A) as K3A.
+Annotated A101C (unit B) as K3B.
+Annotated A101C (unit A) as K4A.
+Annotated A101C (unit B) as K4B.
+Annotated UD2-12NUN-L as K5.
+Annotated UD2-12NUN-L as K6.
+Annotated UD2-12NUN-L as K7.
+Annotated L-USL2012C as L1.
+Annotated 4.7uH as L2.
+Annotated NR6028 (47uH) as L3.
+Annotated LCXND6060WHL330MMG as L4.
+Annotated LED_E as LED1.
+Annotated LED_E as LED2.
+Annotated LED_E as LED3.
+Annotated S14K230 as MOV1.
+Annotated S14K230 as MOV2.
+Annotated S14K230 as MOV3.
+Annotated S14K230 as MOV4.
+Annotated S14K230 as MOV5.
+Annotated S14K230 as MOV6.
+Annotated S14K230 as MOV7.
+Annotated S14K230 as MOV8.
+Annotated WST-1205S as PZ1.
+Annotated BTS50080 as Q1.
+Annotated BTS50080 as Q2.
+Annotated BTS50080 as Q3.
+Annotated BTS50080 as Q4.
+Annotated MJD41C as Q5.
+Annotated 470 as R1.
+Annotated 3k 1% as R2.
+Annotated 117k as R3.
+Annotated 10k as R4.
+Annotated 1k as R5.
+Annotated 33K as R6.
+Annotated 470 as R7.
+Annotated 10k as R8.
+Annotated 117k as R9.
+Annotated 1k as R10.
+Annotated 10k as R11.
+Annotated 3k 1% as R12.
+Annotated 33K as R13.
+Annotated 1k as R14.
+Annotated 470 as R15.
+Annotated 117k as R16.
+Annotated 1k as R17.
+Annotated 33K as R18.
+Annotated 3k 1% as R19.
+Annotated 1k as R20.
+Annotated 1k as R21.
+Annotated 470 as R22.
+Annotated 117k as R23.
+Annotated 1k as R24.
+Annotated 33K as R25.
+Annotated 3k 1% as R26.
+Annotated 1k as R27.
+Annotated 10k as R28.
+Annotated 10k as R29.
+Annotated 10k as R30.
+Annotated 10k as R31.
+Annotated 10k as R32.
+Annotated 10k as R33.
+Annotated 10k as R34.
+Annotated 10k as R35.
+Annotated 10k as R36.
+Annotated 10k as R37.
+Annotated 117k as R38.
+Annotated 10k as R39.
+Annotated 10k as R40.
+Annotated 10 as R41.
+Annotated 33K as R42.
+Annotated 10k as R43.
+Annotated 10k as R44.
+Annotated 10k as R45.
+Annotated 1k as R46.
+Annotated 10k as R47.
+Annotated 10k as R48.
+Annotated 10k as R49.
+Annotated 1k as R50.
+Annotated 10k as R51.
+Annotated 10k as R52.
+Annotated 10k as R53.
+Annotated 10k as R54.
+Annotated 10k as R55.
+Annotated 10k as R56.
+Annotated 1k as R57.
+Annotated 1k as R58.
+Annotated 120 as R59.
+Annotated 200 as R60.
+Annotated 22 as R61.
+Annotated 200 as R62.
+Annotated 22 as R63.
+Annotated 22 as R64.
+Annotated 22 as R65.
+Annotated 120 as R66.
+Annotated 22 as R67.
+Annotated 0 as R68.
+Annotated 10k as R69.
+Annotated 10k as R70.
+Annotated 10k as R71.
+Annotated 22 as R72.
+Annotated 1M as R73.
+Annotated 22 as R74.
+Annotated 1k as R75.
+Annotated 22 as R76.
+Annotated 22 as R77.
+Annotated 22 as R78.
+Annotated 120 as R79.
+Annotated 220 as R80.
+Annotated 10k as R81.
+Annotated 10k as R82.
+Annotated 10k as R83.
+Annotated 390 as R84.
+Annotated 1k as R85.
+Annotated 390 as R86.
+Annotated 10k as R87.
+Annotated 1k as R88.
+Annotated 10k as R89.
+Annotated 10k as R90.
+Annotated 10k as R91.
+Annotated 10k as R92.
+Annotated 22 as R93.
+Annotated 33K as R94.
+Annotated 0 as R95.
+Annotated 10k as R96.
+Annotated 1k as R97.
+Annotated 10k as R98.
+Annotated 22k as R99.
+Annotated 10k as R100.
+Annotated 22k as R101.
+Annotated 0 as R102.
+Annotated 887k as R103.
+Annotated 200k as R104.
+Annotated 49.9R as R105.
+Annotated 49.9R as R106.
+Annotated 49.9R as R107.
+Annotated 49.9R as R108.
+Annotated 1k5 as R109.
+Annotated 10k as R110.
+Annotated 2k2 as R111.
+Annotated 330 as R112.
+Annotated 33 as R113.
+Annotated 33 as R114.
+Annotated 33 as R115.
+Annotated 33 as R116.
+Annotated 33 as R117.
+Annotated 33 as R118.
+Annotated 33 as R119.
+Annotated 33 as R120.
+Annotated 2k2 as R121.
+Annotated 33 as R122.
+Annotated 33 as R123.
+Annotated 330 as R124.
+Annotated 12.1k 1% as R125.
+Annotated 33 as R126.
+Annotated 10k as R127.
+Annotated 0 as R128.
+Annotated 100k as R129.
+Annotated 10 as R130.
+Annotated 0 as R131.
+Annotated 0 as R132.
+Annotated 0 as R133.
+Annotated 0 as R134.
+Annotated 0 as R135.
+Annotated 10k as R136.
+Annotated 10k as R137.
+Annotated 10k as R138.
+Annotated 1k as R139.
+Annotated 1k as R140.
+Annotated 1k as R141.
+Annotated 49.9k as R142.
+Annotated 15.8K as R143.
+Annotated TL3336AF160Q as S1.
+Annotated -NPN-SOT23-BEC as T1.
+Annotated -NPN-SOT23-BEC (BFS17NTA) as T2.
+Annotated TLA2518IRTET as U1.
+Annotated ULN2003AD (ULQ2004D1013TR) as U2.
+Annotated LM324D (unit E) as U3E.
+Annotated LM324D (unit A) as U3A.
+Annotated LM324D (unit B) as U3B.
+Annotated LM324D (unit E) as U4E.
+Annotated LM324D (unit A) as U4A.
+Annotated LM324D (unit C) as U3C.
+Annotated LM324D (unit B) as U4B.
+Annotated LM324D (unit C) as U4C.
+Annotated LM324D (unit D) as U3D.
+Annotated 4504D (unit B) as U5B.
+Annotated LM324D (unit D) as U4D.
+Annotated LM339D (unit B) as U6B.
+Annotated LM339D (unit A) as U6A.
+Annotated 4504D (unit A) as U5A.
+Annotated LM339D (unit C) as U6C.
+Annotated TLV379IDBVT as U7.
+Annotated LM339D (unit D) as U6D.
+Annotated ACS725LLCTR-20AB-T as U8.
+Annotated LM339D (unit E) as U6E.
+Annotated ACS725LLCTR-20AB-T as U9.
+Annotated LM339D (unit D) as U10D.
+Annotated LM339D (unit A) as U10A.
+Annotated ULN2003AD (ULQ2004D1013TR) as U11.
+Annotated LM339D (unit E) as U10E.
+Annotated ACS725LLCTR-20AB-T as U12.
+Annotated LM339D (unit C) as U10C.
+Annotated ACS725LLCTR-20AB-T as U13.
+Annotated LM339D (unit B) as U10B.
+Annotated SMFLP24.0 as U14.
+Annotated SMFLP24.0 as U15.
+Annotated TPS22919DCKT as U16.
+Annotated ICL3232ECBNZ as U17.
+Annotated ATWILC1000-MR110PB as U18.
+Annotated TCAN332G as U19.
+Annotated ISL3172E as U20.
+Annotated TCAN332G as U21.
+Annotated W25Q128JVSIM as U22.
+Annotated STM32H753BIT6 (unit B) as U23B.
+Annotated STM32H753BIT6 (unit C) as U23C.
+Annotated STM32H753BIT6 (unit D) as U23D.
+Annotated STM32H753BIT6 (unit A) as U23A.
+Annotated MCP1501T-33E/CHY as U24.
+Annotated SMFLP24.0 as U25.
+Annotated TPS2553DBVR as U26.
+Annotated TUSB321RWBR as U27.
+Annotated TPD4E05U06DQAR as U28.
+Annotated LAN8742A-CZ as U29.
+Annotated 93AA46AE48T as U30.
+Annotated STLD40DPUR as U31.
+Annotated W9812G6KH-6 as U32.
+Annotated AP1509-50SG-13 as U33.
+Annotated AP2114HA-3.3TRG1 as U34.
+Annotated AOZ1282 as U35.
+Annotated TF322P32K7680RX as Y1.
+Annotated ASFL1-25.000MHZ as Y2.
+Annotated ASFL1-50.000MHZ as Y3.
+Annotation complete.

@@ -5244,7 +5244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08a16493-f810-41e4-b904-5e43217e8bc7")
-		(property "Reference" "R101"
+		(property "Reference" "R99"
 			(at 247.65 118.3386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5307,7 +5307,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R101")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -5324,7 +5324,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d9f0291-b128-48b9-9af3-5b9faf4c17ba")
-		(property "Reference" "#SUPPLY304"
+		(property "Reference" "#SUPPLY094"
 			(at 316.23 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -5384,7 +5384,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY304")
+					(reference "#SUPPLY094")
 					(unit 1)
 				)
 			)
@@ -5482,7 +5482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1659305d-6a1c-43c0-a1c5-4028d70b30c0")
-		(property "Reference" "R100"
+		(property "Reference" "R98"
 			(at 111.9886 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5545,7 +5545,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R100")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -5562,7 +5562,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c582fbf-77b4-424c-863e-08bfd2872e5e")
-		(property "Reference" "#+3V0300"
+		(property "Reference" "#+3V045"
 			(at 213.36 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -5622,7 +5622,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#+3V0300")
+					(reference "#+3V045")
 					(unit 1)
 				)
 			)
@@ -5639,7 +5639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ee9190d-a99d-495d-9f06-abf312889c67")
-		(property "Reference" "#SUPPLY084"
+		(property "Reference" "#SUPPLY093"
 			(at 186.69 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5699,7 +5699,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY084")
+					(reference "#SUPPLY093")
 					(unit 1)
 				)
 			)
@@ -5716,7 +5716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "278fd475-2211-413c-8984-ff74eb4a0af0")
-		(property "Reference" "#P+300"
+		(property "Reference" "#P+014"
 			(at 182.88 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5776,7 +5776,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#P+300")
+					(reference "#P+014")
 					(unit 1)
 				)
 			)
@@ -5793,7 +5793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ab09d25-06f7-43bc-a2da-bbe3a26b87a2")
-		(property "Reference" "R104"
+		(property "Reference" "R102"
 			(at 320.04 178.8414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5856,7 +5856,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R104")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -5947,7 +5947,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40bea762-4fcb-4702-ab4b-5280ab1d27af")
-		(property "Reference" "#SUPPLY088"
+		(property "Reference" "#SUPPLY0101"
 			(at 340.36 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -6007,7 +6007,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY088")
+					(reference "#SUPPLY0101")
 					(unit 1)
 				)
 			)
@@ -6024,7 +6024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "455f50f8-65c5-40d1-b639-c181e900d5cb")
-		(property "Reference" "C115"
+		(property "Reference" "C65"
 			(at 224.536 174.625 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6087,7 +6087,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "C115")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -6104,7 +6104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47d43e46-d206-4df4-b2fc-14e9ec0f0d1d")
-		(property "Reference" "#SUPPLY303"
+		(property "Reference" "#SUPPLY0100"
 			(at 261.62 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -6164,7 +6164,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY303")
+					(reference "#SUPPLY0100")
 					(unit 1)
 				)
 			)
@@ -6255,7 +6255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e5792c3-8f81-4fdd-9666-cdb560c83fa9")
-		(property "Reference" "#SUPPLY301"
+		(property "Reference" "#SUPPLY098"
 			(at 256.54 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -6315,7 +6315,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY301")
+					(reference "#SUPPLY098")
 					(unit 1)
 				)
 			)
@@ -6332,7 +6332,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58062f3c-f571-4d12-99f6-af595fe665d7")
-		(property "Reference" "D14"
+		(property "Reference" "D17"
 			(at 338.709 206.756 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6395,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "D14")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -6412,7 +6412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e9b8854-15f2-40db-a9f7-d8427323e328")
-		(property "Reference" "#P+301"
+		(property "Reference" "#P+013"
 			(at 223.52 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6472,7 +6472,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#P+301")
+					(reference "#P+013")
 					(unit 1)
 				)
 			)
@@ -6489,7 +6489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f677833-c76b-4041-9568-47a8a7e14fdf")
-		(property "Reference" "U36"
+		(property "Reference" "U27"
 			(at 172.72 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6605,7 +6605,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "U36")
+					(reference "U27")
 					(unit 1)
 				)
 			)
@@ -6622,7 +6622,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "617878cc-c54a-4c13-9d09-97f51055b815")
-		(property "Reference" "#+3V036"
+		(property "Reference" "#+3V044"
 			(at 271.78 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6682,7 +6682,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#+3V036")
+					(reference "#+3V044")
 					(unit 1)
 				)
 			)
@@ -6699,7 +6699,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6312c079-c8fa-4c4e-b790-6afd2d30f12e")
-		(property "Reference" "R165"
+		(property "Reference" "R100"
 			(at 177.546 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6762,7 +6762,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R165")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -6779,7 +6779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7304627a-7cb8-4b61-8322-c2d0b2868542")
-		(property "Reference" "#SUPPLY306"
+		(property "Reference" "#SUPPLY095"
 			(at 223.52 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6839,7 +6839,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY306")
+					(reference "#SUPPLY095")
 					(unit 1)
 				)
 			)
@@ -6856,7 +6856,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c200a72-d330-4bfb-9156-1c2013303c17")
-		(property "Reference" "R99"
+		(property "Reference" "R96"
 			(at 175.4886 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6919,7 +6919,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R99")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -6936,7 +6936,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c43970e-cdd7-4bc2-9c80-ab508759d6c3")
-		(property "Reference" "C54"
+		(property "Reference" "C64"
 			(at 129.286 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6999,7 +6999,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "C54")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -7016,7 +7016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84373d94-80f2-4ab3-a38c-41698d320a08")
-		(property "Reference" "#SUPPLY302"
+		(property "Reference" "#SUPPLY099"
 			(at 259.08 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -7076,7 +7076,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY302")
+					(reference "#SUPPLY099")
 					(unit 1)
 				)
 			)
@@ -7093,7 +7093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d131e32-082a-4d26-8117-27c02ca7e22b")
-		(property "Reference" "#SUPPLY085"
+		(property "Reference" "#SUPPLY092"
 			(at 271.78 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7153,7 +7153,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY085")
+					(reference "#SUPPLY092")
 					(unit 1)
 				)
 			)
@@ -7170,7 +7170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e356e6a-ed30-4604-8f2d-4409e57b14f0")
-		(property "Reference" "U33"
+		(property "Reference" "U25"
 			(at 279.908 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7229,7 +7229,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "U33")
+					(reference "U25")
 					(unit 1)
 				)
 			)
@@ -7246,7 +7246,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "953193b3-3d8a-4a7b-b65b-ce86f2c752cf")
-		(property "Reference" "#SUPPLY320"
+		(property "Reference" "#SUPPLY0102"
 			(at 328.93 254 0)
 			(hide yes)
 			(show_name no)
@@ -7306,7 +7306,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY320")
+					(reference "#SUPPLY0102")
 					(unit 1)
 				)
 			)
@@ -7323,7 +7323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95e96874-b687-41e7-8b78-d8f12937902f")
-		(property "Reference" "#SUPPLY054"
+		(property "Reference" "#SUPPLY091"
 			(at 128.27 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7383,7 +7383,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY054")
+					(reference "#SUPPLY091")
 					(unit 1)
 				)
 			)
@@ -7400,7 +7400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9640f1d1-47bf-4579-93b1-5ac603843655")
-		(property "Reference" "R170"
+		(property "Reference" "R103"
 			(at 153.899 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7463,7 +7463,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R170")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -7480,7 +7480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b02c590-9a2e-446c-90ee-a4d0e23dd0df")
-		(property "Reference" "#+3V034"
+		(property "Reference" "#+3V043"
 			(at 173.99 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7540,7 +7540,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#+3V034")
+					(reference "#+3V043")
 					(unit 1)
 				)
 			)
@@ -7557,7 +7557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a785fcc2-bcc6-42c5-8fe3-1f9b871c79f0")
-		(property "Reference" "R171"
+		(property "Reference" "R104"
 			(at 214.859 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7620,7 +7620,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R171")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -7637,7 +7637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b136ca6b-2f0b-46c2-bed1-55624ebf3c3d")
-		(property "Reference" "#SUPPLY300"
+		(property "Reference" "#SUPPLY097"
 			(at 254 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -7697,7 +7697,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY300")
+					(reference "#SUPPLY097")
 					(unit 1)
 				)
 			)
@@ -7714,7 +7714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c73e37c8-ae72-4220-a731-ebea1fa5754e")
-		(property "Reference" "J11"
+		(property "Reference" "J12"
 			(at 248.92 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7867,7 +7867,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "J11")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -7885,7 +7885,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7fe5b30-e106-43f2-a5ea-f8d40a969842")
-		(property "Reference" "U35"
+		(property "Reference" "U26"
 			(at 151.13 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8056,7 +8056,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "U35")
+					(reference "U26")
 					(unit 1)
 				)
 			)
@@ -8073,7 +8073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8569d58-51ef-4f37-9fe5-a1ff4c5d4edc")
-		(property "Reference" "#SUPPLY321"
+		(property "Reference" "#SUPPLY0103"
 			(at 331.47 254 0)
 			(hide yes)
 			(show_name no)
@@ -8133,7 +8133,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY321")
+					(reference "#SUPPLY0103")
 					(unit 1)
 				)
 			)
@@ -8150,7 +8150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2909569-745f-4b15-851d-ede7897bcfe1")
-		(property "Reference" "R103"
+		(property "Reference" "R97"
 			(at 275.3614 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8213,7 +8213,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R103")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -8230,7 +8230,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e31b2293-558e-46dd-8c39-dadd0bb09ee2")
-		(property "Reference" "R102"
+		(property "Reference" "R101"
 			(at 265.43 125.9586 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8293,7 +8293,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "R102")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -8310,7 +8310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e577f9bb-2951-4f49-b1fc-e3f05931a2a1")
-		(property "Reference" "C59"
+		(property "Reference" "C63"
 			(at 187.706 108.585 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8373,7 +8373,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "C59")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -8390,7 +8390,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e83ca928-6e16-4008-b57d-9fb11d7b1c6b")
-		(property "Reference" "#SUPPLY305"
+		(property "Reference" "#SUPPLY096"
 			(at 182.88 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -8450,7 +8450,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#SUPPLY305")
+					(reference "#SUPPLY096")
 					(unit 1)
 				)
 			)
@@ -8467,7 +8467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb73a5d1-e788-49b0-9104-cad0b83be9b5")
-		(property "Reference" "U37"
+		(property "Reference" "U28"
 			(at 322.58 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8577,7 +8577,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "U37")
+					(reference "U28")
 					(unit 1)
 				)
 			)
@@ -8594,7 +8594,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f83b3ef1-bf4a-4a5a-8785-9c39f1e53fa6")
-		(property "Reference" "#P+017"
+		(property "Reference" "#P+012"
 			(at 128.27 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8654,7 +8654,7 @@
 		(instances
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/ed25b1c6-5ef9-4765-bbfc-6aeeb7056eb4"
-					(reference "#P+017")
+					(reference "#P+012")
 					(unit 1)
 				)
 			)
