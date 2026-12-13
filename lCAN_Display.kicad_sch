@@ -6073,9 +6073,9 @@
 		)
 		(uuid "6d9fe5bc-6757-4b8b-ad29-ac9c88136d5d")
 	)
-	(text "Use:\nNHD-4.3-480272EF-ASXP-CTP\n"
+	(text "Use: NHD-4.3-480272EF-ASXP-CTP, \nCap touch controller: FT5426G\n"
 		(exclude_from_sim no)
-		(at 182.88 66.04 0)
+		(at 178.308 57.912 0)
 		(effects
 			(font
 				(size 1.778 1.5113)
@@ -6116,6 +6116,16 @@
 			(justify left bottom)
 		)
 		(uuid "bafddf8e-be38-46b6-a745-c8b9532dab04")
+	)
+	(text "Chinese cheap alternative: ER-TFT043A3-3, \nCap touch controller: FT5206"
+		(exclude_from_sim no)
+		(at 200.914 64.516 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d2fd549d-c368-47b1-ae00-89caf1b78371")
 	)
 	(text "BLUE"
 		(exclude_from_sim no)
@@ -20539,7 +20549,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 224.155 56.515 0)
+			(at 224.536 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
