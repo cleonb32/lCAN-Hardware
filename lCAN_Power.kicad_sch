@@ -3562,6 +3562,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "(DNP)"
+		(exclude_from_sim no)
+		(at 249.174 171.196 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "449c329f-aa51-4e9d-9bd5-2c0b15ab493a")
+	)
+	(text "(DNP)"
+		(exclude_from_sim no)
+		(at 186.944 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "836c4a98-27f8-4d4e-a6b3-f2515437af4b")
+	)
 	(text "USE CAP: EEU-FC1V102SB"
 		(exclude_from_sim no)
 		(at 187.96 106.68 90)

@@ -14349,6 +14349,12 @@
 		(uuid "566972f6-8c2e-415d-ab8c-404be8c33aea")
 	)
 	(junction
+		(at 850.9 717.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "580ae3cc-d1f4-44a5-8af9-ab6fe6b7f238")
+	)
+	(junction
 		(at 725.17 707.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14467,12 +14473,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73394c21-c954-439b-af95-a229a412277e")
-	)
-	(junction
-		(at 889 717.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "788e9c79-6dbc-46b3-85cd-49ea4edff09d")
 	)
 	(junction
 		(at 909.32 581.66)
@@ -14655,6 +14655,12 @@
 		(uuid "b74d0bfd-8ae7-4503-b6e8-93aef570272a")
 	)
 	(junction
+		(at 942.34 261.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba2944f1-0469-41b8-bb43-e85e9af9a347")
+	)
+	(junction
 		(at 779.78 671.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14683,12 +14689,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2cf7811-197d-4e1b-a741-fea6530d18c3")
-	)
-	(junction
-		(at 942.34 267.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5227400-0d78-4d22-b793-174d9a381b52")
 	)
 	(junction
 		(at 891.54 683.26)
@@ -14761,6 +14761,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e033e04d-e67b-4a84-954f-03a8892bd3e4")
+	)
+	(junction
+		(at 853.44 707.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e14aa97e-a26a-4a97-af22-d5cbc7260851")
 	)
 	(junction
 		(at 970.28 581.66)
@@ -15212,6 +15218,16 @@
 	)
 	(wire
 		(pts
+			(xy 864.87 707.39) (xy 853.44 707.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a894a29-8310-4f19-82ce-231dbd20c476")
+	)
+	(wire
+		(pts
 			(xy 947.42 427.99) (xy 958.85 427.99)
 		)
 		(stroke
@@ -15452,7 +15468,7 @@
 	)
 	(wire
 		(pts
-			(xy 889 713.74) (xy 889 717.55)
+			(xy 850.9 716.28) (xy 850.9 717.55)
 		)
 		(stroke
 			(width 0)
@@ -15529,16 +15545,6 @@
 			(type solid)
 		)
 		(uuid "162e7a5c-fe11-4f2b-99e0-d544e271e9ac")
-	)
-	(wire
-		(pts
-			(xy 831.85 717.55) (xy 889 717.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1639b168-014a-4086-8433-dc2d113398df")
 	)
 	(wire
 		(pts
@@ -16022,7 +16028,7 @@
 	)
 	(wire
 		(pts
-			(xy 942.34 262.89) (xy 942.34 266.7)
+			(xy 942.34 259.08) (xy 942.34 261.62)
 		)
 		(stroke
 			(width 0)
@@ -16332,16 +16338,6 @@
 	)
 	(wire
 		(pts
-			(xy 961.39 267.97) (xy 961.39 270.51)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "317926b0-1292-41a0-8355-09a6f613805b")
-	)
-	(wire
-		(pts
 			(xy 831.85 676.91) (xy 834.39 676.91)
 		)
 		(stroke
@@ -16439,6 +16435,16 @@
 			(type solid)
 		)
 		(uuid "35b4ee51-2f88-4723-b572-72afe380d4de")
+	)
+	(wire
+		(pts
+			(xy 864.87 727.71) (xy 864.87 725.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35bd2434-6ddf-4670-94d0-fb6b14f6b896")
 	)
 	(wire
 		(pts
@@ -16712,6 +16718,16 @@
 	)
 	(wire
 		(pts
+			(xy 864.87 717.55) (xy 864.87 707.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4148b4cd-3d72-4a05-a90d-3cd340e23d71")
+	)
+	(wire
+		(pts
 			(xy 612.14 231.14) (xy 612.14 236.22)
 		)
 		(stroke
@@ -16719,16 +16735,6 @@
 			(type solid)
 		)
 		(uuid "42c425d9-3c4a-4672-b5a0-32f3d2e59464")
-	)
-	(wire
-		(pts
-			(xy 956.31 267.97) (xy 961.39 267.97)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "43db0513-b9a7-495d-80b0-6d8ad0d442c2")
 	)
 	(wire
 		(pts
@@ -16829,6 +16835,16 @@
 			(type solid)
 		)
 		(uuid "464063bd-27ca-43d7-b56c-6b3e45e887a9")
+	)
+	(wire
+		(pts
+			(xy 942.34 276.86) (xy 939.8 276.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4641f8e9-e266-4fee-aa33-2b70d0c4851b")
 	)
 	(wire
 		(pts
@@ -18142,16 +18158,6 @@
 	)
 	(wire
 		(pts
-			(xy 948.69 267.97) (xy 942.34 267.97)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "6d5972ed-2549-4d70-ab5d-c6f983069abf")
-	)
-	(wire
-		(pts
 			(xy 955.04 581.66) (xy 962.66 581.66)
 		)
 		(stroke
@@ -18319,6 +18325,16 @@
 			(type default)
 		)
 		(uuid "73c0cc20-8b92-4b86-b4bc-2c0b642d6e99")
+	)
+	(wire
+		(pts
+			(xy 942.34 261.62) (xy 949.96 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c13839-76e4-4bd2-8bde-a16adf7e98c9")
 	)
 	(wire
 		(pts
@@ -18942,16 +18958,6 @@
 	)
 	(wire
 		(pts
-			(xy 939.8 276.86) (xy 942.34 276.86)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8b2c8c69-ebad-491b-ad16-393d2e3219c8")
-	)
-	(wire
-		(pts
 			(xy 351.79 246.38) (xy 359.41 246.38)
 		)
 		(stroke
@@ -19542,7 +19548,7 @@
 	)
 	(wire
 		(pts
-			(xy 889 728.98) (xy 889 725.17)
+			(xy 850.9 727.71) (xy 850.9 725.17)
 		)
 		(stroke
 			(width 0)
@@ -19912,16 +19918,6 @@
 	)
 	(wire
 		(pts
-			(xy 942.34 276.86) (xy 942.34 267.97)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "af090c00-e0a3-40ae-a1df-61c05a74c5c8")
-	)
-	(wire
-		(pts
 			(xy 957.58 294.64) (xy 957.58 297.18)
 		)
 		(stroke
@@ -19959,6 +19955,16 @@
 			(type solid)
 		)
 		(uuid "b10913dc-af8e-4e2f-a4a2-798c3b9d38cd")
+	)
+	(wire
+		(pts
+			(xy 831.85 717.55) (xy 850.9 717.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b18e75ea-e448-4fb6-abfe-0101959af43b")
 	)
 	(wire
 		(pts
@@ -20422,6 +20428,16 @@
 	)
 	(wire
 		(pts
+			(xy 942.34 261.62) (xy 942.34 276.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c6a8f0f6-ee23-432f-b49a-d140dcef0dc2")
+	)
+	(wire
+		(pts
 			(xy 525.78 256.54) (xy 518.16 256.54)
 		)
 		(stroke
@@ -20532,6 +20548,16 @@
 	)
 	(wire
 		(pts
+			(xy 831.85 712.47) (xy 834.39 712.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca1cdfab-ecd2-4365-9f84-da759bc8b6c0")
+	)
+	(wire
+		(pts
 			(xy 722.63 476.25) (xy 735.33 476.25)
 		)
 		(stroke
@@ -20609,6 +20635,16 @@
 			(type default)
 		)
 		(uuid "ce71ae70-5335-467c-bc15-c1141546e712")
+	)
+	(wire
+		(pts
+			(xy 949.96 271.78) (xy 949.96 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf4be3f2-d9ea-4771-9717-f8423b7326e9")
 	)
 	(wire
 		(pts
@@ -20869,16 +20905,6 @@
 			(type default)
 		)
 		(uuid "d96e2247-66b9-49fc-9663-106ae0970c3f")
-	)
-	(wire
-		(pts
-			(xy 831.85 712.47) (xy 843.28 712.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9a4cfaa-0428-4501-8ad1-799b3224254d")
 	)
 	(wire
 		(pts
@@ -21859,16 +21885,6 @@
 			(type solid)
 		)
 		(uuid "fab54811-cae6-44f8-9468-348e2ff707ff")
-	)
-	(wire
-		(pts
-			(xy 942.34 267.97) (xy 942.34 266.7)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "faf791b0-c575-427e-acc8-758fc5cf15bd")
 	)
 	(wire
 		(pts
@@ -22971,7 +22987,7 @@
 		(uuid "d57c9bde-196c-430c-9215-9d6c93aa0e5b")
 	)
 	(label "STM32_ADC_REF"
-		(at 843.28 712.47 0)
+		(at 834.39 712.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26310,7 +26326,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
-		(at 961.39 273.05 0)
+		(at 949.96 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26320,7 +26336,7 @@
 		(dnp no)
 		(uuid "03154bc3-d5e6-406e-8605-01c713e66dfb")
 		(property "Reference" "#SUPPLY068"
-			(at 961.39 273.05 0)
+			(at 949.96 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26331,7 +26347,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 959.485 276.225 0)
+			(at 951.23 276.352 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26342,7 +26358,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 961.39 273.05 0)
+			(at 949.96 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26353,7 +26369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 961.39 273.05 0)
+			(at 949.96 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26364,7 +26380,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 961.39 273.05 0)
+			(at 949.96 274.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26932,6 +26948,83 @@
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
 					(reference "#SUPPLY060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
+		(at 864.87 730.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e9abe47-0eee-4403-b04c-c9a657097f6c")
+		(property "Reference" "#SUPPLY0138"
+			(at 864.87 730.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 866.394 732.028 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 864.87 730.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 864.87 730.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 864.87 730.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89686870-be43-425a-ae17-e21e58aa64c3")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "#SUPPLY0138")
 					(unit 1)
 				)
 			)
@@ -28062,7 +28155,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
-		(at 889 731.52 0)
+		(at 850.9 730.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28072,7 +28165,7 @@
 		(dnp no)
 		(uuid "23a98eb4-25b0-4343-aa6c-861231d15580")
 		(property "Reference" "#SUPPLY088"
-			(at 889 731.52 0)
+			(at 850.9 730.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28083,7 +28176,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 887.095 734.695 0)
+			(at 852.17 732.282 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28094,7 +28187,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 889 731.52 0)
+			(at 850.9 730.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28105,7 +28198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 889 731.52 0)
+			(at 850.9 730.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28116,7 +28209,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 889 731.52 0)
+			(at 850.9 730.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31147,8 +31240,8 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:C-USC0603")
-		(at 951.23 267.97 90)
-		(mirror x)
+		(at 949.96 264.16 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31158,7 +31251,7 @@
 		(dnp no)
 		(uuid "54bea91b-2285-4416-a338-e587af8f2994")
 		(property "Reference" "C34"
-			(at 954.786 266.065 90)
+			(at 952.5 261.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31169,7 +31262,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 954.786 268.859 90)
+			(at 952.5 265.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31180,7 +31273,7 @@
 			)
 		)
 		(property "Footprint" "logic CAN_04_28_2025a:C0603"
-			(at 951.23 267.97 0)
+			(at 949.96 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31191,7 +31284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 951.23 267.97 0)
+			(at 949.96 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31202,7 +31295,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 951.23 267.97 0)
+			(at 949.96 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32204,6 +32297,86 @@
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
 					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:C-USC0603")
+		(at 864.87 720.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64644c88-41b4-4380-9add-5d53122ef010")
+		(property "Reference" "C99"
+			(at 868.807 719.3026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100nF"
+			(at 868.934 721.6648 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:C0603"
+			(at 864.87 720.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 864.87 720.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 864.87 720.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35f101d4-8102-413d-ac0a-2033e2c7cf0c")
+		)
+		(pin "2"
+			(uuid "e65a343a-fbf9-4436-a603-2833ddd23edd")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "C99")
 					(unit 1)
 				)
 			)
@@ -34835,7 +35008,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:C-USC0603")
-		(at 889 720.09 0)
+		(at 850.9 720.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34845,7 +35018,7 @@
 		(dnp no)
 		(uuid "9e09fb98-d63e-400b-b47b-7b08c9ac23ce")
 		(property "Reference" "C60"
-			(at 892.937 719.3026 0)
+			(at 854.837 719.3026 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34856,7 +35029,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 893.064 721.6648 0)
+			(at 854.964 721.6648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34867,7 +35040,7 @@
 			)
 		)
 		(property "Footprint" "logic CAN_04_28_2025a:C0603"
-			(at 889 720.09 0)
+			(at 850.9 720.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34878,7 +35051,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 889 720.09 0)
+			(at 850.9 720.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34889,7 +35062,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 889 720.09 0)
+			(at 850.9 720.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37174,7 +37347,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:+3V3")
-		(at 942.34 260.35 0)
+		(at 942.34 256.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37184,7 +37357,7 @@
 		(dnp no)
 		(uuid "bddb8834-82ed-4439-81cd-6b4919407aa1")
 		(property "Reference" "#+3V028"
-			(at 942.34 260.35 0)
+			(at 942.34 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37195,7 +37368,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 944.88 257.81 90)
+			(at 944.88 254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37206,7 +37379,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 942.34 260.35 0)
+			(at 942.34 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37217,7 +37390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 942.34 260.35 0)
+			(at 942.34 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37228,7 +37401,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 942.34 260.35 0)
+			(at 942.34 256.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39712,7 +39885,7 @@
 				)
 			)
 		)
-		(property "Value" "MS621R II27E"
+		(property "Value" "MS421R"
 			(at 717.042 727.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40637,7 +40810,7 @@
 	)
 	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:+3V3")
-		(at 889 711.2 0)
+		(at 850.9 713.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40647,7 +40820,7 @@
 		(dnp no)
 		(uuid "dfd0accf-aeb3-4fde-b0ce-3328c4fd8c67")
 		(property "Reference" "#+3V042"
-			(at 889 711.2 0)
+			(at 850.9 713.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40658,7 +40831,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 886.46 716.28 90)
+			(at 852.932 715.772 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40669,7 +40842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 889 711.2 0)
+			(at 850.9 713.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40680,7 +40853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 889 711.2 0)
+			(at 850.9 713.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40691,7 +40864,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 889 711.2 0)
+			(at 850.9 713.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -999,7 +999,7 @@
         "uuid": "d06d6671-634f-4f77-9acc-26379ff44a7d"
       }
     ],
-    "used_designators": "J1-15,J17,R1-145,C1-98,#+3V1-63,#SUPPLY1-137,T1-2,#FRAME1-6,#P+1-18,BAT1,D1-21,MOV1-8,F1,FB1-2,LED1-3,K1-7,L1-4,PZ1,Q1-5,S1,U1-35,Y1-3",
+    "used_designators": "J1-15,J17,R1-145,C1-99,#+3V1-63,#SUPPLY1-138,T1-2,#FRAME1-6,#P+1-18,BAT1,D1-21,MOV1-8,F1,FB1-2,LED1-3,K1-7,L1-4,PZ1,Q1-5,S1,U1-35,Y1-3",
     "variants": []
   },
   "sheets": [
