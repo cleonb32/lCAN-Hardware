@@ -3564,16 +3564,6 @@
 	)
 	(text "(DNP)"
 		(exclude_from_sim no)
-		(at 249.174 171.196 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "449c329f-aa51-4e9d-9bd5-2c0b15ab493a")
-	)
-	(text "(DNP)"
-		(exclude_from_sim no)
 		(at 186.944 166.37 0)
 		(effects
 			(font
@@ -4802,7 +4792,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "04db8a7d-1454-435a-87eb-1f3c27bd9de9")
 		(property "Reference" "U34"
 			(at 208.28 156.718 0)
@@ -6423,7 +6413,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "22uF"
 			(at 242.316 174.371 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6434,7 +6424,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "logic CAN_04_28_2025a:C0603"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 241.3 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -7273,7 +7263,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f78e146a-2474-41c0-852d-6ff81008be44")
 		(property "Reference" "C94"
 			(at 194.056 164.465 0)

@@ -6710,7 +6710,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 170.688 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)

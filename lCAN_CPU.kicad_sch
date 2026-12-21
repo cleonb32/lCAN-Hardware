@@ -14367,12 +14367,6 @@
 		(uuid "5a663a5b-f6ba-4004-9608-dda0bb40fdac")
 	)
 	(junction
-		(at 967.74 681.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c570cc5-7018-4295-b47f-c51cf6029349")
-	)
-	(junction
 		(at 819.15 528.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14473,6 +14467,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73394c21-c954-439b-af95-a229a412277e")
+	)
+	(junction
+		(at 165.1 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7550cf13-3f8a-487d-820a-ee4bf33b464a")
+	)
+	(junction
+		(at 180.34 274.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76d239b7-0962-41a1-8ae7-995eaa865590")
 	)
 	(junction
 		(at 909.32 581.66)
@@ -14815,6 +14821,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9d56591-e0e3-4945-8018-cfdebeff008a")
+	)
+	(junction
+		(at 967.74 681.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbfe7c86-cd8b-4383-9c00-dbb25e78ca20")
 	)
 	(no_connect
 		(at 589.28 241.3)
@@ -16508,7 +16520,7 @@
 	)
 	(wire
 		(pts
-			(xy 967.74 681.99) (xy 967.74 675.64)
+			(xy 967.74 681.99) (xy 967.74 674.37)
 		)
 		(stroke
 			(width 0)
@@ -19548,6 +19560,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 274.32) (xy 180.34 274.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a2b301a7-3e43-4ef7-ac28-ccbc5b415205")
+	)
+	(wire
+		(pts
 			(xy 850.9 727.71) (xy 850.9 725.17)
 		)
 		(stroke
@@ -20958,6 +20980,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 274.32) (xy 165.1 274.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "dad4f7b2-099f-4701-9da3-94f3f91ef45b")
+	)
+	(wire
+		(pts
 			(xy 916.94 581.66) (xy 924.56 581.66)
 		)
 		(stroke
@@ -21605,6 +21637,16 @@
 			(type solid)
 		)
 		(uuid "f0d437f3-6eeb-4312-a5e6-3f05a1022d59")
+	)
+	(wire
+		(pts
+			(xy 165.1 274.32) (xy 165.1 269.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f15c314e-9e85-49ff-8e24-e2f5f39749ac")
 	)
 	(wire
 		(pts
@@ -27197,7 +27239,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "122793b0-0043-4378-b0b5-c553684b9bf9")
 		(property "Reference" "R68"
 			(at 372.618 228.1174 90)
@@ -28308,6 +28350,87 @@
 		)
 	)
 	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:DIODE-SOD123")
+		(at 170.18 274.32 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2564439d-1afa-4bad-9dcb-a21d7d787411")
+		(property "Reference" "D22"
+			(at 167.64 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "4148"
+			(at 167.64 278.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:SOD123"
+			(at 170.18 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Flyback diode for PZ1"
+			(at 170.18 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "c016ccbf-f07a-4796-b82a-25d13a95a108")
+		)
+		(pin "A"
+			(uuid "108e9c90-2ba7-4f7a-9c6f-b951fa815e99")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:GND")
 		(at 942.34 302.26 0)
 		(unit 1)
@@ -28486,7 +28609,7 @@
 				)
 			)
 		)
-		(property "Value" "MCP1501T-33E/CHY"
+		(property "Value" "MCP1501T-30E/CHY"
 			(at 933.45 700.024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28727,7 +28850,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2d15300b-111f-4b08-a1d9-6eace272d719")
 		(property "Reference" "R95"
 			(at 753.3386 703.58 0)
@@ -29520,7 +29643,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "393d887f-f035-4584-a6d4-c029d9f42b2c")
 		(property "Reference" "R61"
 			(at 414.782 201.1426 0)
@@ -31986,7 +32109,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "628bb8a1-098e-4c61-9f79-f7af60bdf3ff")
 		(property "Reference" "J11"
 			(at 130.175 530.86 0)
@@ -33603,83 +33726,6 @@
 		)
 	)
 	(symbol
-		(lib_id "logic CAN_04_28_2025a-eagle-import:+5V")
-		(at 967.74 673.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7b35d236-bef8-4df0-bf01-8df6d7039621")
-		(property "Reference" "#P+011"
-			(at 967.74 673.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 965.2 678.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 967.74 673.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 967.74 673.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 967.74 673.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e7a0126-a466-4b6a-9811-d4a4cd549c09")
-		)
-		(instances
-			(project "lCAN"
-				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
-					(reference "#P+011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:C-USC0603")
 		(at 876.3 210.82 0)
 		(mirror y)
@@ -35172,7 +35218,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a1b862e0-132b-4d09-9f94-ed67f8e2e4df")
 		(property "Reference" "R71"
 			(at 728.218 236.728 0)
@@ -39792,7 +39838,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d1a93874-4e1d-4c85-9a5b-caad7752a855")
 		(property "Reference" "R90"
 			(at 816.864 545.592 0)
@@ -41622,7 +41668,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e5d76c18-1951-42fd-bd31-7b5898ab5966")
 		(property "Reference" "R83"
 			(at 730.758 277.368 0)
@@ -43132,6 +43178,83 @@
 			(project "lCAN"
 				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
 					(reference "#SUPPLY084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:+3V3")
+		(at 967.74 671.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb6a8245-8d85-4dbc-b9e3-77eaa0ff6475")
+		(property "Reference" "#+3V064"
+			(at 967.74 671.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 965.2 676.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 967.74 671.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 967.74 671.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 967.74 671.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e21f76ce-1ff4-41b8-86c8-999e3f7e3222")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/e62f5adf-039f-4fc3-a6d9-55eed8804d47"
+					(reference "#+3V064")
 					(unit 1)
 				)
 			)
