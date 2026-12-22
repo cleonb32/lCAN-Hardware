@@ -914,7 +914,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin power_in line
 					(at -15.24 5.08 0)
 					(length 5.08)
 					(name "VCC"
@@ -4401,7 +4401,7 @@
 	)
 	(text "Add pull down on MAC CS pin"
 		(exclude_from_sim no)
-		(at 233.68 216.408 0)
+		(at 229.616 216.662 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4586,16 +4586,6 @@
 			(type default)
 		)
 		(uuid "01ebad8b-98b1-4a3f-a511-8badf6a08f3f")
-	)
-	(wire
-		(pts
-			(xy 224.79 218.44) (xy 226.06 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03ed985a-ccf1-4fcd-93aa-39cb27005a67")
 	)
 	(wire
 		(pts
@@ -5289,7 +5279,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 127) (xy 237.49 127)
+			(xy 223.52 127) (xy 229.87 127)
 		)
 		(stroke
 			(width 0)
@@ -6247,16 +6237,6 @@
 		)
 		(uuid "0371d685-1bde-421a-a607-5f7fe1803b3b")
 	)
-	(label "PHY_LED1"
-		(at 228.6 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0bb3e7d3-eb56-4d98-872c-be64c6475140")
-	)
 	(label "PHY_TXD1"
 		(at 152.4 124.46 0)
 		(effects
@@ -6626,6 +6606,16 @@
 			(justify left bottom)
 		)
 		(uuid "eecdd7cd-2ff8-46de-a192-d31abc54b461")
+	)
+	(label "PHY_LED1"
+		(at 229.87 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4ab6225-72f6-470e-b45e-733a3e3c2d35")
 	)
 	(global_label "ETH_RXD1"
 		(shape bidirectional)

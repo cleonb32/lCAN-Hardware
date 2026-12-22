@@ -1,0 +1,130 @@
+ERC report (2026-12-21T13:16:59, Encoding UTF8)
+Report includes: Warnings
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'MCP1501T'
+    ; warning
+    @(36750 mils, 27150 mils): Symbol U24 [MCP1501T-33E]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'TPS2553DBVR'
+    ; warning
+    @(5950 mils, 4250 mils): Symbol U26 [TPS2553DBVR]
+
+***** Sheet /Input and Output/
+[missing_unit]: Symbol #FRAME1 has unplaced units [ A ]
+    ; warning
+    @(31550 mils, 23950 mils): Symbol #FRAME1 [FRAME_D_L]
+
+***** Sheet /CPU/
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(14250 mils, 11500 mils): Symbol J8 Pin SW_A [SW_A, Unspecified, Line]
+    @(14850 mils, 11500 mils): Symbol R85 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(14250 mils, 11600 mils): Symbol J8 Pin SW_B [SW_B, Unspecified, Line]
+    @(14250 mils, 11300 mils): Symbol J8 Pin GND4 [GND4, Power input, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 8700 mils): Symbol U18 Pin 20 [VBATT, Bidirectional, Line]
+    @(14650 mils, 7100 mils): Symbol #FLG09 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 8800 mils): Symbol U18 Pin 23 [VDDIO, Bidirectional, Line]
+    @(14650 mils, 7100 mils): Symbol #FLG09 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@7 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@6 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@8 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@4 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@2 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin 29 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@5 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@9 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@3 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(23200 mils, 10300 mils): Symbol U18 Pin PAD@1 [GND_PAD, Bidirectional, Line]
+    @(8450 mils, 5300 mils): Symbol #FLG08 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(31400 mils, 7300 mils): Symbol K5 Pin 1 [1, Bidirectional, Line]
+    @(8000 mils, 3650 mils): Symbol #FLG11 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(31400 mils, 8600 mils): Symbol K6 Pin 1 [1, Bidirectional, Line]
+    @(8000 mils, 3650 mils): Symbol #FLG11 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(37000 mils, 10900 mils): Symbol U20 Pin 8 [VCC, Bidirectional, Line]
+    @(14650 mils, 7100 mils): Symbol #FLG09 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(40500 mils, 10500 mils): Symbol K7 Pin 1 [1, Bidirectional, Line]
+    @(8000 mils, 3650 mils): Symbol #FLG11 Pin 1 [Power output, Line]
+[missing_unit]: Symbol #FRAME2 has unplaced units [ A ]
+    ; warning
+    @(41600 mils, 35550 mils): Symbol #FRAME2 [FRAME_E_L]
+
+***** Sheet /USB/
+
+***** Sheet /Ethernet/
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(7300 mils, 8600 mils): Symbol U30 Pin 6 [VCC, Bidirectional, Line]
+    @(14650 mils, 7100 mils): Symbol #FLG09 Pin 1 [Power output, Line]
+
+***** Sheet /Display/
+[missing_unit]: Symbol #FRAME5 has unplaced units [ A ]
+    ; warning
+    @(11850 mils, 11100 mils): Symbol #FRAME5 [DINA3_L]
+
+***** Sheet /Power Supply/
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(9300 mils, 6400 mils): Symbol U34 Pin 2 [VOUT@1, Bidirectional, Line]
+    @(14650 mils, 7100 mils): Symbol #FLG09 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(9300 mils, 6500 mils): Symbol U34 Pin 4 [VOUT@2, Bidirectional, Line]
+    @(14650 mils, 7100 mils): Symbol #FLG09 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(10000 mils, 3600 mils): Symbol U33 Pin 3 [FB, Bidirectional, Line]
+    @(12450 mils, 4350 mils): Symbol #FLG10 Pin 1 [Power output, Line]
+[missing_unit]: Symbol #FRAME6 has unplaced units [ A ]
+    ; warning
+    @(11950 mils, 11100 mils): Symbol #FRAME6 [DINA3_L]
+
+ ** ERC messages: 28  Errors 0  Warnings 28
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
