@@ -6208,7 +6208,7 @@
 		(at 116.84 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "45c0e764-14fd-4a44-b4fa-4e4eef651996")
+		(uuid "4e2ec782-27fc-4286-a026-280d6542ece1")
 	)
 	(junction
 		(at 345.44 55.88)
@@ -6221,12 +6221,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d5c3a85-1292-4372-82e7-ba3caa71cfab")
-	)
-	(junction
-		(at 116.84 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6412f116-cef8-44a3-bbe2-2fa3542385af")
 	)
 	(junction
 		(at 368.3 185.42)
@@ -6299,6 +6293,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd00e318-23cc-40b3-aef0-5e7e84106c29")
+	)
+	(junction
+		(at 116.84 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce71e60c-0946-4676-acaa-584ee4a54c05")
 	)
 	(junction
 		(at 355.6 185.42)
@@ -12082,8 +12082,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10"
-			(at 117.348 83.312 0)
+		(property "Value" "5.6"
+			(at 117.856 81.534 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13602,8 +13602,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "100nF"
-			(at 117.856 65.151 0)
+		(property "Value" "1uF 50V X7R"
+			(at 114.046 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15351,7 +15351,7 @@
 		(dnp no)
 		(uuid "5b101863-5726-404c-a5ce-6530a858b9f3")
 		(property "Reference" "R129"
-			(at 107.1626 82.55 0)
+			(at 106.426 79.756 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15361,7 +15361,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "12k"
 			(at 109.728 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17556,7 +17556,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 50V X7R"
 			(at 125.476 65.151 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21242,7 +21242,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "logic CAN_04_28_2025a:L2012C"
+		(property "Footprint" "logic CAN_04_28_2025a:L_TDK_VLS201612"
 			(at 60.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -21266,6 +21266,28 @@
 		)
 		(property "Description" ""
 			(at 60.96 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "VLS201612HBX-4R7M-1"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 60.96 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

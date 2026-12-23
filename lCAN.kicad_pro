@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -78,7 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|65225000|105150000|7d390109-032f-4914-8cb5-a3de7b011874|8ce40941-25ae-470c-bcc6-f9d0498b996f",
+          "clearance|65225000|105300000|8ce40941-25ae-470c-bcc6-f9d0498b996f|7d390109-032f-4914-8cb5-a3de7b011874",
           ""
         ],
         [
@@ -90,7 +90,7 @@
           ""
         ],
         [
-          "clearance|65995000|105850000|751cd9f7-8c77-4ffb-8e56-76b3bdb0ddf1|9f8b345e-8fad-422a-8090-689e321a8de0",
+          "clearance|65995000|105700000|9f8b345e-8fad-422a-8090-689e321a8de0|751cd9f7-8c77-4ffb-8e56-76b3bdb0ddf1",
           ""
         ],
         [
@@ -142,7 +142,7 @@
           ""
         ],
         [
-          "items_not_allowed|204900000|129000000|90174346-76e9-42f9-8ba6-5a3a2bef52c8|00000000-0000-0000-0000-000000000000",
+          "items_not_allowed|205150000|128000000|90174346-76e9-42f9-8ba6-5a3a2bef52c8|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -1421,7 +1421,7 @@
         "uuid": "d06d6671-634f-4f77-9acc-26379ff44a7d"
       }
     ],
-    "used_designators": "J1-15,J17,R1-145,C1-100,#+3V1-65,#SUPPLY1-138,T1-2,#FRAME1-6,#P+1-18,BAT1,D1-21,MOV1-8,F1,FB1-2,LED1-3,K1-7,L1-4,PZ1,Q1-5,S1,U1-35,Y1-3",
+    "used_designators": "R1-145,J1-15,J17,#+3V1-65,C1-101,#SUPPLY1-139,T1-2,#FRAME1-6,#P+1-18,BAT1,D1-21,F1,MOV1-8,FB1-2,K1-7,LED1-3,L1-4,PZ1,Q1-5,S1,U1-35,Y1-3",
     "variants": []
   },
   "sheets": [

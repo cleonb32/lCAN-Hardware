@@ -8157,12 +8157,6 @@
 		(uuid "47e292ce-b49c-45b8-aee5-b9e868e88443")
 	)
 	(junction
-		(at 543.56 332.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57da1f4d-dced-49a3-b5c5-255a83ca5a6d")
-	)
-	(junction
 		(at 701.04 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8185,6 +8179,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64d614da-325b-4dbe-9679-5c085b30713a")
+	)
+	(junction
+		(at 543.56 336.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "698bf665-add0-4522-b8dd-0e7fedd41eb5")
 	)
 	(junction
 		(at 673.1 327.66)
@@ -8944,6 +8944,16 @@
 	)
 	(wire
 		(pts
+			(xy 543.56 328.93) (xy 543.56 336.55)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "175c7a8f-e702-42a2-9749-e8efbf4315e0")
+	)
+	(wire
+		(pts
 			(xy 53.34 299.72) (xy 40.64 299.72)
 		)
 		(stroke
@@ -9421,16 +9431,6 @@
 			(type solid)
 		)
 		(uuid "2bbdb951-bf5d-453e-9869-7d14740cb06e")
-	)
-	(wire
-		(pts
-			(xy 543.56 325.12) (xy 543.56 332.74)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "2bd86709-42c7-4540-850f-19dd11f88f37")
 	)
 	(wire
 		(pts
@@ -10074,6 +10074,16 @@
 	)
 	(wire
 		(pts
+			(xy 534.67 335.28) (xy 552.45 335.28)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "569753e2-4466-4220-a971-3083905489f5")
+	)
+	(wire
+		(pts
 			(xy 683.26 157.48) (xy 688.34 157.48)
 		)
 		(stroke
@@ -10191,6 +10201,16 @@
 			(type solid)
 		)
 		(uuid "5d14790a-73ef-4f7b-b618-0a3a400d82e4")
+	)
+	(wire
+		(pts
+			(xy 524.51 327.66) (xy 528.32 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5da55280-abe2-458e-a02b-dcba8973a865")
 	)
 	(wire
 		(pts
@@ -10394,6 +10414,16 @@
 	)
 	(wire
 		(pts
+			(xy 532.13 325.12) (xy 532.13 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bc4d7ce-3b17-4830-9b37-a9bfbdcd50d2")
+	)
+	(wire
+		(pts
 			(xy 698.5 220.98) (xy 701.04 220.98)
 		)
 		(stroke
@@ -10524,6 +10554,16 @@
 	)
 	(wire
 		(pts
+			(xy 528.32 327.66) (xy 528.32 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722c8e71-d4f3-45c5-a5f4-a2ff4b3f9d29")
+	)
+	(wire
+		(pts
 			(xy 142.24 294.64) (xy 111.76 294.64)
 		)
 		(stroke
@@ -10531,6 +10571,16 @@
 			(type solid)
 		)
 		(uuid "72ce593d-b2f4-402b-a70b-d262fb221c56")
+	)
+	(wire
+		(pts
+			(xy 524.51 325.12) (xy 532.13 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "734bcab2-17bb-4d05-825c-336f959b9000")
 	)
 	(wire
 		(pts
@@ -10654,16 +10704,6 @@
 	)
 	(wire
 		(pts
-			(xy 524.51 327.66) (xy 553.72 327.66)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "796b994b-9722-4d35-abd7-0179ca0c67f9")
-	)
-	(wire
-		(pts
 			(xy 640.08 256.54) (xy 629.92 256.54)
 		)
 		(stroke
@@ -10751,6 +10791,16 @@
 			(type solid)
 		)
 		(uuid "7a9f52d2-fca5-4322-a54c-a0bfe4e7749b")
+	)
+	(wire
+		(pts
+			(xy 524.51 336.55) (xy 543.56 336.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac8832b-e02e-42b3-ab09-9d637af5c269")
 	)
 	(wire
 		(pts
@@ -10964,6 +11014,16 @@
 	)
 	(wire
 		(pts
+			(xy 543.56 336.55) (xy 543.56 340.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8b7a8f8f-f2d0-4a5e-b17c-a8f1e41b2ab0")
+	)
+	(wire
+		(pts
 			(xy 701.04 340.36) (xy 701.04 337.82)
 		)
 		(stroke
@@ -11051,16 +11111,6 @@
 			(type default)
 		)
 		(uuid "8f1994b9-c1d7-4d0b-a8ef-ab73f8c74965")
-	)
-	(wire
-		(pts
-			(xy 524.51 332.74) (xy 543.56 332.74)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8f2e102c-354c-49e7-bb4d-02438f346be0")
 	)
 	(wire
 		(pts
@@ -11351,16 +11401,6 @@
 			(type default)
 		)
 		(uuid "a36af245-dda9-4696-89c1-307e4696b5be")
-	)
-	(wire
-		(pts
-			(xy 524.51 325.12) (xy 543.56 325.12)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a3fcae77-4f83-4405-ba4a-acbcd7b47c54")
 	)
 	(wire
 		(pts
@@ -11744,6 +11784,16 @@
 	)
 	(wire
 		(pts
+			(xy 534.67 332.74) (xy 534.67 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8e65e0e-6d25-4912-9860-de077614366a")
+	)
+	(wire
+		(pts
 			(xy 198.12 396.24) (xy 200.66 396.24)
 		)
 		(stroke
@@ -11771,6 +11821,16 @@
 			(type solid)
 		)
 		(uuid "bad536ae-6d77-4217-939f-49740ef2b410")
+	)
+	(wire
+		(pts
+			(xy 524.51 335.28) (xy 524.51 336.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb938b2f-8138-436f-918d-167098627a7a")
 	)
 	(wire
 		(pts
@@ -11971,6 +12031,16 @@
 			(type solid)
 		)
 		(uuid "c578fe25-ca5b-4a57-8af8-20faed463da1")
+	)
+	(wire
+		(pts
+			(xy 524.51 332.74) (xy 534.67 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c57f8b7f-feaa-4e49-9a6a-aba6aefd9de9")
 	)
 	(wire
 		(pts
@@ -12281,16 +12351,6 @@
 			(type solid)
 		)
 		(uuid "d8c265a9-3b09-4cc1-813e-68b4ec941f17")
-	)
-	(wire
-		(pts
-			(xy 524.51 335.28) (xy 552.45 335.28)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d9106957-cf58-40dc-b177-8315f0ec03c5")
 	)
 	(wire
 		(pts
@@ -12874,16 +12934,6 @@
 	)
 	(wire
 		(pts
-			(xy 543.56 332.74) (xy 543.56 340.36)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "f786e3e4-54ee-43ff-a320-35b3f1dd18c9")
-	)
-	(wire
-		(pts
 			(xy 558.8 521.97) (xy 553.72 521.97)
 		)
 		(stroke
@@ -12954,6 +13004,16 @@
 	)
 	(wire
 		(pts
+			(xy 532.13 327.66) (xy 553.72 327.66)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fb4779ff-0449-44d2-928c-9f7e9f83ec8d")
+	)
+	(wire
+		(pts
 			(xy 347.98 233.68) (xy 337.82 233.68)
 		)
 		(stroke
@@ -12971,6 +13031,16 @@
 			(type solid)
 		)
 		(uuid "fba908c2-b4f4-412f-909d-093d2b8fc072")
+	)
+	(wire
+		(pts
+			(xy 528.32 328.93) (xy 543.56 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbc7ab69-28be-4514-8143-7dd0b2e1abd1")
 	)
 	(wire
 		(pts
@@ -15577,7 +15647,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LM324D"
+		(property "Value" "LM324DR"
 			(at 675.64 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -16343,7 +16413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/bf/7e/d7/a4/67/86/4e/89/CD00000460.pdf/files/CD00000460.pdf/jcr:content/translations/en.CD00000460.pdf"
 			(at 187.96 537.21 0)
 			(hide yes)
 			(show_name no)
@@ -16354,8 +16424,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 187.96 537.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 187.96 537.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16437,7 +16519,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 369.57 446.659 0)
 			(hide yes)
 			(show_name no)
@@ -17087,7 +17169,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17370,6 +17452,18 @@
 			)
 		)
 		(property "Datasheet" "https://www.allegromicro.com/-/media/files/datasheets/acs725-datasheet.pdf"
+			(at 568.96 491.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C459334"
 			(at 568.96 491.49 0)
 			(hide yes)
 			(show_name no)
@@ -17836,8 +17930,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 190.5 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 190.5 358.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17996,8 +18102,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FerriteBead"
-			(at 290.322 125.984 0)
+		(property "Value" "PE-0603PFB121ST"
+			(at 282.194 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18077,7 +18183,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP6004"
+		(property "Value" "MCP6004T-I/SL"
 			(at 358.14 276.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18100,6 +18206,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 355.6 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7378"
 			(at 355.6 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -18193,7 +18310,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "4504D"
+		(property "Value" "CD4504BM96"
 			(at 91.44 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -18217,6 +18334,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 99.06 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C151885"
 			(at 99.06 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -18316,7 +18444,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 407.924 414.782 0)
 			(hide yes)
 			(show_name no)
@@ -18635,7 +18763,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP6004"
+		(property "Value" "MCP6004T-I/SL"
 			(at 358.14 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -18659,6 +18787,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 355.6 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7378"
 			(at 355.6 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -18752,7 +18891,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 407.924 440.182 0)
 			(hide yes)
 			(show_name no)
@@ -18994,7 +19133,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 528.066 414.528 0)
 			(hide yes)
 			(show_name no)
@@ -19078,7 +19217,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LM324D"
+		(property "Value" "LM324DR"
 			(at 675.64 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -19195,7 +19334,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "27K"
 			(at 676.402 336.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19546,8 +19685,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 190.5 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 190.5 322.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20116,7 +20267,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP6004"
+		(property "Value" "MCP6004T-I/SL"
 			(at 358.14 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20139,6 +20290,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 355.6 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7378"
 			(at 355.6 254 0)
 			(hide yes)
 			(show_name no)
@@ -20628,7 +20790,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "4504D"
+		(property "Value" "CD4504BM96"
 			(at 91.44 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -20652,6 +20814,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 99.06 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C151885"
 			(at 99.06 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -21065,7 +21238,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 530.606 373.888 0)
 			(hide yes)
 			(show_name no)
@@ -21227,7 +21400,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 384.81 398.399 0)
 			(hide yes)
 			(show_name no)
@@ -21339,7 +21512,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/bf/7e/d7/a4/67/86/4e/89/CD00000460.pdf/files/CD00000460.pdf/jcr:content/translations/en.CD00000460.pdf"
 			(at 190.5 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -21350,8 +21523,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 190.5 436.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 190.5 436.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21905,7 +22090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3V"
+		(property "Value" "PESD3V3L1BAF"
 			(at 703.58 267.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21939,6 +22124,39 @@
 			)
 		)
 		(property "Description" "Zener diode"
+			(at 701.04 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C552512"
+			(at 701.04 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD3V3L1BAF"
+			(at 701.04 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
 			(at 701.04 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -21987,7 +22205,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3V"
+		(property "Value" "PESD3V3L1BAF"
 			(at 703.58 166.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22021,6 +22239,39 @@
 			)
 		)
 		(property "Description" "Zener diode"
+			(at 701.04 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C552512"
+			(at 701.04 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD3V3L1BAF"
+			(at 701.04 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
 			(at 701.04 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -22613,7 +22864,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP6004"
+		(property "Value" "MCP6004T-I/SL"
 			(at 358.14 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22636,6 +22887,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 355.6 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7378"
 			(at 355.6 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -22729,7 +22991,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 533.146 511.048 0)
 			(hide yes)
 			(show_name no)
@@ -22891,7 +23153,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3V"
+		(property "Value" "PESD3V3L1BAF"
 			(at 703.58 233.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22925,6 +23187,39 @@
 			)
 		)
 		(property "Description" "Zener diode"
+			(at 701.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C552512"
+			(at 701.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD3V3L1BAF"
+			(at 701.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
 			(at 701.04 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -22972,7 +23267,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LM324D"
+		(property "Value" "LM324DR"
 			(at 675.64 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -23166,7 +23461,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 407.924 391.922 0)
 			(hide yes)
 			(show_name no)
@@ -23274,7 +23569,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/bf/7e/d7/a4/67/86/4e/89/CD00000460.pdf/files/CD00000460.pdf/jcr:content/translations/en.CD00000460.pdf"
 			(at 223.52 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -23285,8 +23580,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 223.52 436.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 223.52 436.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23717,6 +24024,18 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C459334"
+			(at 568.96 532.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
 			(at 568.96 534.67 0)
 			(hide yes)
@@ -23987,7 +24306,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/bf/7e/d7/a4/67/86/4e/89/CD00000460.pdf/files/CD00000460.pdf/jcr:content/translations/en.CD00000460.pdf"
 			(at 190.5 474.98 0)
 			(hide yes)
 			(show_name no)
@@ -23998,8 +24317,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 190.5 474.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 190.5 474.98 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24081,7 +24412,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BTS50080"
+		(property "Value" "BTS500801TEAAUMA1"
 			(at 452.12 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24170,7 +24501,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 364.49 474.599 0)
 			(hide yes)
 			(show_name no)
@@ -25058,7 +25389,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -25758,8 +26089,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 190.5 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 190.5 396.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25865,6 +26208,18 @@
 			)
 		)
 		(property "Datasheet" "https://www.allegromicro.com/-/media/files/datasheets/acs725-datasheet.pdf"
+			(at 571.5 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C459334"
 			(at 571.5 394.97 0)
 			(hide yes)
 			(show_name no)
@@ -25990,6 +26345,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 299.72 444.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7512"
 			(at 299.72 444.5 0)
 			(hide yes)
 			(show_name no)
@@ -26446,6 +26812,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1855739"
+			(at 271.78 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 271.78 147.32 0)
 			(show_name no)
@@ -26538,7 +26915,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LM324D"
+		(property "Value" "LM324DR"
 			(at 675.64 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -26656,7 +27033,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 382.27 479.679 0)
 			(hide yes)
 			(show_name no)
@@ -26747,7 +27124,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 384.81 446.659 0)
 			(hide yes)
 			(show_name no)
@@ -26917,7 +27294,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 405.384 480.822 0)
 			(hide yes)
 			(show_name no)
@@ -27511,6 +27888,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2060139"
+			(at 701.04 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 701.04 330.2 0)
 			(show_name no)
@@ -27647,7 +28035,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 372.11 418.719 0)
 			(hide yes)
 			(show_name no)
@@ -27924,6 +28312,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7512"
+			(at 391.16 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 391.16 147.32 0)
 			(show_name no)
@@ -28015,7 +28414,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -28274,7 +28673,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BTS50080"
+		(property "Value" "BTS500801TEAAUMA1"
 			(at 452.12 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28631,8 +29030,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 185.42 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 185.42 287.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29837,7 +30248,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 406.654 422.402 0)
 			(hide yes)
 			(show_name no)
@@ -30077,7 +30488,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -30258,7 +30669,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -30365,7 +30776,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -30585,6 +30996,18 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C459334"
+			(at 571.5 435.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
 			(at 571.5 438.15 0)
 			(hide yes)
@@ -30757,7 +31180,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 720.09 324.358 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31629,7 +32052,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 405.384 475.742 0)
 			(hide yes)
 			(show_name no)
@@ -32504,7 +32927,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BTS50080"
+		(property "Value" "BTS500801TEAAUMA1"
 			(at 452.12 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32828,7 +33251,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -33169,7 +33592,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x06"
+		(property "Value" "0039301060"
 			(at 516.89 332.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33262,7 +33685,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BTS50080"
+		(property "Value" "BTS500801TEAAUMA1"
 			(at 452.12 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33430,7 +33853,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -33613,7 +34036,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3V"
+		(property "Value" "PESD3V3L1BAF"
 			(at 703.58 196.8499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33647,6 +34070,39 @@
 			)
 		)
 		(property "Description" "Zener diode"
+			(at 701.04 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C552512"
+			(at 701.04 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD3V3L1BAF"
+			(at 701.04 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
 			(at 701.04 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -33694,7 +34150,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LM324D"
+		(property "Value" "LM324DR"
 			(at 675.64 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -33832,7 +34288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/bf/7e/d7/a4/67/86/4e/89/CD00000460.pdf/files/CD00000460.pdf/jcr:content/translations/en.CD00000460.pdf"
 			(at 187.96 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -33843,8 +34299,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
 			(at 187.96 518.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
+			(at 187.96 518.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34086,7 +34554,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 407.924 447.802 0)
 			(hide yes)
 			(show_name no)
@@ -34170,7 +34638,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 369.57 398.399 0)
 			(hide yes)
 			(show_name no)
@@ -34342,7 +34810,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -34482,7 +34950,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C350549"
+			(at 223.52 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "497-19624-ND"
 			(at 223.52 287.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34566,7 +35045,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "A101C"
+		(property "Value" "A101CS12VDC"
 			(at 384.81 421.259 0)
 			(hide yes)
 			(show_name no)
@@ -34656,7 +35135,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 407.924 399.542 0)
 			(hide yes)
 			(show_name no)
@@ -35137,7 +35616,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MCP6004"
+		(property "Value" "MCP6004T-I/SL"
 			(at 358.14 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35160,6 +35639,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 355.6 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7378"
 			(at 355.6 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -35253,7 +35743,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MKDS-03"
+		(property "Value" "1715035 (MKDS-03)"
 			(at 530.606 470.408 0)
 			(hide yes)
 			(show_name no)
@@ -35496,7 +35986,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "43045-10_S"
+		(property "Value" "0430451000"
 			(at 568.96 190.5 0)
 			(hide yes)
 			(show_name no)

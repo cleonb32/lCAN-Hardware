@@ -1,0 +1,179 @@
+(footprint "L_TDK_VLS201612"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TDK VLS201612 2.0x1.6mm power inductor, TDK recommended land pattern (0.5/1.0/0.5 x 1.6 mm)")
+	(tags "inductor TDK VLS201612 2016")
+	(property "Reference" "REF**"
+		(at 0 -1.7 0)
+		(layer "F.SilkS")
+		(uuid "692803ea-f6ac-4a55-801f-ac943ab2dcfb")
+		(effects
+			(font
+				(size 0.8 0.75)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Value" "L_TDK_VLS201612"
+		(at 0 1.7 0)
+		(layer "F.Fab")
+		(uuid "c75a6791-221f-470c-a347-57d7f5d64339")
+		(effects
+			(font
+				(size 0.8 0.75)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" "https://product.tdk.com/info/en/catalog/datasheets/inductor_commercial_power_vls201612hbx-1_en.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7af9dba4-742d-4129-98c4-1ea4e08c9e78")
+		(effects
+			(font
+				(size 0.8 0.75)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Description" "TDK VLS201612 power inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54ee7d99-542c-42f5-9a62-d0b868d6538b")
+		(effects
+			(font
+				(size 0.8 0.75)
+				(thickness 0.08)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.25 -1.05)
+		(end 1.25 -1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6bc9959-1572-4d7e-a46e-6c256928bfd6")
+	)
+	(fp_line
+		(start 1.25 -1.05)
+		(end 1.25 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "96ad1a19-f810-4eef-a837-568c30dde89c")
+	)
+	(fp_line
+		(start 1.25 1.05)
+		(end -1.25 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "61f9acce-621f-439e-a67e-54e8b7f51f8d")
+	)
+	(fp_line
+		(start -1.25 1.05)
+		(end -1.25 -1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f4417cdf-812c-4265-8744-ff8e79c2ca6a")
+	)
+	(fp_line
+		(start -1.0 -0.8)
+		(end 1.0 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1bda6ca5-8dec-4682-874e-c45ddeae3c9e")
+	)
+	(fp_line
+		(start 1.0 -0.8)
+		(end 1.0 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af30a15c-cef7-465a-93a9-d261547a58b4")
+	)
+	(fp_line
+		(start 1.0 0.8)
+		(end -1.0 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4a7422d9-d322-4cb8-a5ef-115acc3c7648")
+	)
+	(fp_line
+		(start -1.0 0.8)
+		(end -1.0 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4614eb1c-3d23-42df-9e60-d41b784a9b8d")
+	)
+	(fp_line
+		(start -0.25 -0.95)
+		(end 0.25 -0.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e76b2baf-1499-4a8e-9fad-25baab13f30f")
+	)
+	(fp_line
+		(start -0.25 0.95)
+		(end 0.25 0.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0dd8b27d-a0a6-4957-ae4f-6dce5b28b417")
+	)
+	(pad "1" smd rect
+		(at -0.75 0)
+		(size 0.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a37c33af-a1f3-42d1-a027-d2632e41634f")
+	)
+	(pad "2" smd rect
+		(at 0.75 0)
+		(size 0.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a99ae45c-ac11-4df1-831b-636e4f6d3f6c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lCAN.3dshapes/L_TDK_VLS201612.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

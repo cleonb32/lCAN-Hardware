@@ -5172,7 +5172,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "-NPN-SOT23-BEC (BFS17NTA)"
+		(property "Value" "BFS17NTA"
 			(at 273.05 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5412,7 +5412,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LED_E"
+		(property "Value" "XL-3216UGC"
 			(at 277.495 106.172 90)
 			(hide yes)
 			(show_name no)
@@ -8161,7 +8161,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "330"
 			(at 270.002 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8201,6 +8201,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
 				)
 			)
 		)

@@ -7602,7 +7602,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ASFL1-50.000MHZ"
+		(property "Value" "ASFL1-50.000MHZ-EC-T"
 			(at 68.58 226.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7635,8 +7635,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "XTAL OSC XO 50.0000MHZ HCMOS TTL"
 			(at 76.2 215.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10221,7 +10222,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "L-USL2012C"
+		(property "Value" "330R@100MHz"
 			(at 242.57 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10256,6 +10257,39 @@
 		)
 		(property "Description" ""
 			(at 238.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C74764"
+			(at 238.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BLM21PG331SN1D"
+			(at 238.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 238.76 60.96 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
