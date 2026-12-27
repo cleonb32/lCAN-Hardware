@@ -9,6 +9,7 @@
       (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
     (tstamp 7915813f-e48f-4b92-8e81-3a81fe78e1f4)
   )
+  (attr smd)
   (fp_poly
     (pts
       (xy -0.1999 0.4001)

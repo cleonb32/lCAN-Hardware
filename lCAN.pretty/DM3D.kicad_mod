@@ -8,6 +8,7 @@
       (effects (font (size 0.682752 0.682752) (thickness 0.130048)) (justify left bottom))
     (tstamp 118f058f-6fe1-4e08-b8f9-9cb53805bf3b)
   )
+  (attr smd)
   (fp_text user "-" (at 3.5 -2) (layer "F.SilkS")
       (effects (font (size 0.8 0.8) (thickness 0.097536)) (justify left bottom))
     (tstamp 8cbc9d39-d665-42f4-bb51-66517aecf6c2)

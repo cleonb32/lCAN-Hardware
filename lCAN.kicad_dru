@@ -18,3 +18,7 @@
 (rule "class 4:4"
   (condition "A.NetClass == 'V_relay' && B.NetClass == 'V_relay'")
   (constraint clearance (min 0.3048mm)))
+
+(rule "U28 TPD4E05U06 0.5mm-pitch pads"
+  (condition "A.memberOfFootprint('U28') && B.memberOfFootprint('U28')")
+  (constraint clearance (min 0.15mm)))

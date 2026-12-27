@@ -9,6 +9,7 @@
       (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
     (tstamp 46a7fa6d-f6e4-4289-9f51-8cc050c546ad)
   )
+  (attr smd)
   (fp_text user "SO8 Medium" (at -1.905 1.27) (layer "Cmts.User")
       (effects (font (size 0.280416 0.280416) (thickness 0.024384)) (justify left bottom))
     (tstamp 909218fa-d267-4bc6-b483-9c84ba2840a4)

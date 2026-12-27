@@ -9,6 +9,7 @@
       (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
     (tstamp 34c4e2af-618f-4d9a-bad2-008cabe752b7)
   )
+  (attr smd)
   (fp_line (start -2.31 -10.35) (end -2.31 -11.7)
     (stroke (width 0.1016) (type solid)) (layer "F.SilkS") (tstamp 5ff8f693-85c0-46a7-be92-468fa961258b))
   (fp_line (start -2.31 -10.35) (end -2.31 10.35)

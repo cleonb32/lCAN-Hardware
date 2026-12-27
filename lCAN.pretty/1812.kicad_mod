@@ -8,6 +8,7 @@
       (effects (font (size 0.93472 0.93472) (thickness 0.08128)) (justify left bottom))
     (tstamp 698f2755-3d52-4b98-84b7-9273d57d7c19)
   )
+  (attr smd)
   (fp_line (start -2.175 -1.525) (end 2.175 -1.525)
     (stroke (width 0.1016) (type solid)) (layer "F.Fab") (tstamp d32b31f8-745c-42a7-962d-14c7d54595d0))
   (fp_line (start 2.175 1.525) (end -2.175 1.525)

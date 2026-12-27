@@ -9,6 +9,7 @@
       (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
     (tstamp 1a6f5b61-ddb4-4198-b38f-15fe42238758)
   )
+  (attr smd)
   (fp_arc (start -0.55 -0.5) (mid 0 -0.743303) (end 0.55 -0.5)
     (stroke (width 0.1016) (type solid)) (layer "F.SilkS") (tstamp 625b1dd8-0d3d-42fb-a32d-805b125bf6e3))
   (fp_arc (start 0.55 0.5) (mid 0 0.743303) (end -0.55 0.5)

@@ -26777,6 +26777,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 725.17 695.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C134396"
 			(at 725.17 695.96 0)
 			(hide yes)
@@ -26802,16 +26812,6 @@
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 725.17 695.96 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 725.17 695.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30949,9 +30949,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C730204"
+		(property "Description" ""
 			(at 756.92 570.23 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30960,8 +30959,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C730204"
 			(at 756.92 570.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38469,9 +38469,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C730204"
+		(property "Description" ""
 			(at 768.35 458.47 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38480,8 +38479,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C730204"
 			(at 768.35 458.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39672,9 +39672,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C730204"
+		(property "Description" ""
 			(at 984.25 461.01 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39683,8 +39682,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C730204"
 			(at 984.25 461.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42767,9 +42767,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C730204"
+		(property "Description" ""
 			(at 808.99 689.61 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42778,8 +42777,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C730204"
 			(at 808.99 689.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -8464,6 +8464,46 @@
 	)
 	(wire
 		(pts
+			(xy 335.28 269.24) (xy 330.2 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88ddc3f-9628-4967-a9f3-bc0db2c5ae33")
+	)
+	(wire
+		(pts
+			(xy 335.28 251.46) (xy 330.2 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59331efc-b2d6-4aa8-8543-cd3f8829a52b")
+	)
+	(wire
+		(pts
+			(xy 335.28 233.68) (xy 330.2 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd3cd5a-80af-4b07-8927-ed9a9c7da9d9")
+	)
+	(wire
+		(pts
+			(xy 335.28 203.2) (xy 330.2 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "827ef10f-2020-4ed7-be2a-fcc30a4f7419")
+	)
+	(wire
+		(pts
 			(xy 444.5 177.8) (xy 439.42 177.8)
 		)
 		(stroke
@@ -10234,7 +10274,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 203.2) (xy 337.82 203.2)
+			(xy 347.98 203.2) (xy 345.44 203.2)
 		)
 		(stroke
 			(width 0.1524)
@@ -12264,7 +12304,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 251.46) (xy 337.82 251.46)
+			(xy 347.98 251.46) (xy 345.44 251.46)
 		)
 		(stroke
 			(width 0.1524)
@@ -12734,7 +12774,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 269.24) (xy 337.82 269.24)
+			(xy 347.98 269.24) (xy 345.44 269.24)
 		)
 		(stroke
 			(width 0.1524)
@@ -13014,7 +13054,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 233.68) (xy 337.82 233.68)
+			(xy 347.98 233.68) (xy 345.44 233.68)
 		)
 		(stroke
 			(width 0.1524)
@@ -13583,7 +13623,7 @@
 		(uuid "58a0377f-476e-45be-92b9-1829fa08d8c3")
 	)
 	(label "IS4"
-		(at 337.82 269.24 0)
+		(at 330.2 269.24 0)
 		(effects
 			(font
 				(size 1.2446 1.2446)
@@ -13626,7 +13666,7 @@
 		(uuid "5b81474f-9f15-4544-82f8-bed96d46ef5b")
 	)
 	(label "IS1"
-		(at 337.82 203.2 0)
+		(at 330.2 203.2 0)
 		(effects
 			(font
 				(size 1.2446 1.2446)
@@ -14454,7 +14494,7 @@
 		(uuid "e25e993b-caba-4f98-8566-a2c0934f435d")
 	)
 	(label "IS3"
-		(at 337.82 251.46 0)
+		(at 330.2 251.46 0)
 		(effects
 			(font
 				(size 1.2446 1.2446)
@@ -14524,7 +14564,7 @@
 		(uuid "f21e8441-d9cf-4a08-843f-ad1eba9316b4")
 	)
 	(label "IS2"
-		(at 337.82 233.68 0)
+		(at 330.2 233.68 0)
 		(effects
 			(font
 				(size 1.2446 1.2446)
@@ -15548,6 +15588,326 @@
 		)
 	)
 	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
+		(at 340.36 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49e89f78-6e28-4eee-8bd7-794e1909a89e")
+		(property "Reference" "R147"
+			(at 337.82 267.7414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 339.09 272.542 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:R0603"
+			(at 340.36 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3f99299a-fd29-421e-ab79-a9cd6d0de846")
+		)
+		(pin "1"
+			(uuid "9867c7a9-d2b4-4150-8a0c-0773725b4bc4")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/7e09d554-600d-4a37-bf04-a1c8c6df2cff"
+					(reference "R147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
+		(at 340.36 251.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d63dd532-272d-4a94-908c-b609765af6d3")
+		(property "Reference" "R146"
+			(at 337.82 249.9614 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 339.09 254.762 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:R0603"
+			(at 340.36 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3a2a30a3-eaec-4e6c-9a26-e062271c603d")
+		)
+		(pin "1"
+			(uuid "3cde1674-f76f-4589-a537-1a7fed0044c2")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/7e09d554-600d-4a37-bf04-a1c8c6df2cff"
+					(reference "R146")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
+		(at 340.36 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d2459a4-ab09-455d-8017-6eec529063f0")
+		(property "Reference" "R145"
+			(at 337.82 232.1814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 339.09 236.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:R0603"
+			(at 340.36 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e0acf973-864a-4b0e-8a00-ec78003f5338")
+		)
+		(pin "1"
+			(uuid "0e7548d3-a2e5-43f8-8f84-49c1e081cd69")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/7e09d554-600d-4a37-bf04-a1c8c6df2cff"
+					(reference "R145")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "logic CAN_04_28_2025a-eagle-import:R-US_R0603")
+		(at 340.36 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8241ca0-a7ef-42e0-8567-3302cf56a35c")
+		(property "Reference" "R144"
+			(at 337.82 201.7014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 339.09 206.502 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "logic CAN_04_28_2025a:R0603"
+			(at 340.36 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "33acfd60-7b26-4fea-8329-24055c9ee6c2")
+		)
+		(pin "1"
+			(uuid "1a91173d-cdcb-4b64-8522-ce2e1dae9700")
+		)
+		(instances
+			(project "lCAN"
+				(path "/d06d6671-634f-4f77-9acc-26379ff44a7d/7e09d554-600d-4a37-bf04-a1c8c6df2cff"
+					(reference "R144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "logic CAN_04_28_2025a-eagle-import:+3V3")
 		(at 200.66 375.92 0)
 		(unit 1)
@@ -15764,7 +16124,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "27K"
 			(at 656.082 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16424,7 +16784,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 187.96 537.21 0)
 			(hide yes)
 			(show_name no)
@@ -16435,7 +16795,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 187.96 537.21 0)
 			(hide yes)
 			(show_name no)
@@ -17463,8 +17823,8 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C459334"
-			(at 568.96 491.49 0)
+		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
+			(at 568.96 494.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17475,8 +17835,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
-			(at 568.96 494.03 0)
+		(property "LCSC" "C459334"
+			(at 568.96 491.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17930,7 +18290,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 190.5 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -17941,7 +18301,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 190.5 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -18216,9 +18576,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7378"
+		(property "Description" ""
 			(at 355.6 271.78 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18227,8 +18586,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7378"
 			(at 355.6 271.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18344,9 +18704,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C151885"
+		(property "Description" ""
 			(at 99.06 297.18 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18355,8 +18714,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C151885"
 			(at 99.06 297.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18797,9 +19157,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7378"
+		(property "Description" ""
 			(at 355.6 205.74 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18808,8 +19167,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7378"
 			(at 355.6 205.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19685,7 +20045,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 190.5 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -19696,7 +20056,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 190.5 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -20300,9 +20660,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7378"
+		(property "Description" ""
 			(at 355.6 254 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20311,8 +20670,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7378"
 			(at 355.6 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20824,9 +21184,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C151885"
+		(property "Description" ""
 			(at 99.06 269.24 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20835,8 +21194,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C151885"
 			(at 99.06 269.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21523,7 +21883,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 190.5 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -21534,7 +21894,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 190.5 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -22630,7 +22990,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "27K"
 			(at 656.082 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22897,9 +23257,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7378"
+		(property "Description" ""
 			(at 355.6 236.22 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22908,8 +23267,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7378"
 			(at 355.6 236.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23580,7 +23940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 223.52 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -23591,7 +23951,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 223.52 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -24024,8 +24384,8 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C459334"
-			(at 568.96 532.13 0)
+		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
+			(at 568.96 534.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24036,8 +24396,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
-			(at 568.96 534.67 0)
+		(property "LCSC" "C459334"
+			(at 568.96 532.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24317,7 +24677,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 190.5 474.98 0)
 			(hide yes)
 			(show_name no)
@@ -24328,7 +24688,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 190.5 474.98 0)
 			(hide yes)
 			(show_name no)
@@ -26089,7 +26449,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 190.5 396.24 0)
 			(hide yes)
 			(show_name no)
@@ -26100,7 +26460,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 190.5 396.24 0)
 			(hide yes)
 			(show_name no)
@@ -26219,8 +26579,8 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C459334"
-			(at 571.5 394.97 0)
+		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
+			(at 571.5 397.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26231,8 +26591,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
-			(at 571.5 397.51 0)
+		(property "LCSC" "C459334"
+			(at 571.5 394.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26355,9 +26715,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7512"
+		(property "Description" ""
 			(at 299.72 444.5 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26366,8 +26725,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7512"
 			(at 299.72 444.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26812,9 +27172,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C1855739"
+		(property "Description" ""
 			(at 271.78 147.32 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26823,8 +27182,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C1855739"
 			(at 271.78 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27888,9 +28248,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C2060139"
+		(property "Description" ""
 			(at 701.04 330.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27899,8 +28258,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C2060139"
 			(at 701.04 330.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27955,7 +28315,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "27K"
 			(at 656.082 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28312,9 +28672,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7512"
+		(property "Description" ""
 			(at 391.16 147.32 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28323,8 +28682,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7512"
 			(at 391.16 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29030,7 +29390,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 185.42 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -29041,7 +29401,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 185.42 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -30168,7 +30528,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "27K"
 			(at 656.082 265.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30996,8 +31356,8 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C459334"
-			(at 571.5 435.61 0)
+		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
+			(at 571.5 438.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31008,8 +31368,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Allegro ACS725 isolated Hall-effect current sensor, 3.3 V, +/-20 A bidirectional AC/DC, 66 mV/A, SOIC-8"
-			(at 571.5 438.15 0)
+		(property "LCSC" "C459334"
+			(at 571.5 435.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34299,7 +34659,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 187.96 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -34310,7 +34670,7 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 187.96 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -34950,9 +35310,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C350549"
+		(property "Description" "497-19624-ND"
 			(at 223.52 287.02 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34961,8 +35320,9 @@
 				)
 			)
 		)
-		(property "Description" "497-19624-ND"
+		(property "LCSC" "C350549"
 			(at 223.52 287.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35649,9 +36009,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7378"
+		(property "Description" ""
 			(at 355.6 205.74 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35660,8 +36019,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC" "C7378"
 			(at 355.6 205.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
