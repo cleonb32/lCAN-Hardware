@@ -2639,7 +2639,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "logic CAN_04_28_2025a-eagle-import:ATWILC1000-MR110PB"
+		(symbol "logic CAN_04_28_2025a-eagle-import:ATWINC1500-MR210PB"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2667,7 +2667,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "logic CAN_04_28_2025a:ATWILC1000-MR110PB"
+			(property "Footprint" "logic CAN_04_28_2025a:ATWINC1500-MR210PB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2710,7 +2710,7 @@
 					)
 				)
 			)
-			(symbol "ATWILC1000-MR110PB_1_0"
+			(symbol "ATWINC1500-MR210PB_1_0"
 				(polyline
 					(pts
 						(xy -25.4 33.02) (xy 27.94 33.02)
@@ -36481,7 +36481,7 @@
 		)
 	)
 	(symbol
-		(lib_id "logic CAN_04_28_2025a-eagle-import:ATWILC1000-MR110PB")
+		(lib_id "logic CAN_04_28_2025a-eagle-import:ATWINC1500-MR210PB")
 		(at 556.26 233.68 0)
 		(unit 1)
 		(body_style 1)
@@ -36502,7 +36502,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ATWILC1000-MR110PB"
+		(property "Value" "ATWINC1500-MR210PB"
 			(at 530.86 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36513,7 +36513,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "logic CAN_04_28_2025a:ATWILC1000-MR110PB"
+		(property "Footprint" "logic CAN_04_28_2025a:ATWINC1500-MR210PB"
 			(at 556.26 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -36537,6 +36537,39 @@
 		)
 		(property "Description" ""
 			(at 556.26 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 556.26 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ATWINC1500-MR210PB1952"
+			(at 556.26 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1526206"
+			(at 556.26 233.68 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

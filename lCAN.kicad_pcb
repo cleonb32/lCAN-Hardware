@@ -10025,7 +10025,7 @@
 			)
 		)
 	)
-	(footprint "logic CAN_04_28_2025a:ATWILC1000-MR110PB"
+	(footprint "logic CAN_04_28_2025a:ATWINC1500-MR210PB"
 		(layer "F.Cu")
 		(uuid "3085b576-b47b-496d-8122-16d9abd06993")
 		(at 140.6021 79.1031)
@@ -10041,7 +10041,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ATWILC1000-MR110PB"
+		(property "Value" "ATWINC1500-MR210PB"
 			(at -0.508 2.667 0)
 			(layer "F.Fab")
 			(uuid "93e98b23-8e38-4fbc-a0b1-e50524974e53")
@@ -10073,6 +10073,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb49329f-a971-422b-b700-13529a948f94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ATWINC1500-MR210PB1952"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e8a4318-5f0f-47db-ae03-59bd9af72d1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1526206"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff4460eb-9a76-494c-af6c-e17723b199c1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10697,7 +10736,7 @@
 			(uuid "38affe16-c4b6-4f2b-b64b-c7e6dca63a11")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lCAN.3dshapes/ATWILC1000-MR110PB.step"
+		(model "${KIPRJMOD}/lCAN.3dshapes/ATWINC1500-MR210PB.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51377,7 +51416,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/7e09d554-600d-4a37-bf04-a1c8c6df2cff/4d8f9440-4dd2-4c6a-87a7-bc9ec719f2ed")
+		(path "/7e09d554-600d-4a37-bf04-a1c8c6df2cff/24377ff3-973e-430a-8f43-5ee6cc104587")
 		(sheetname "/Input and Output/")
 		(sheetfile "lCAN_IO.kicad_sch")
 		(units
