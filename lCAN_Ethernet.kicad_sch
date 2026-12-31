@@ -7602,7 +7602,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ASFL1-50.000MHZ-EC-T"
+		(property "Value" "OT1EL89CJI-111YLC-50M"
 			(at 68.58 226.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7636,6 +7636,39 @@
 			)
 		)
 		(property "Description" "XTAL OSC XO 50.0000MHZ HCMOS TTL"
+			(at 76.2 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YXC"
+			(at 76.2 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OT1EL89CJI-111YLC-50M"
+			(at 76.2 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7429728"
 			(at 76.2 215.9 0)
 			(hide yes)
 			(show_name no)

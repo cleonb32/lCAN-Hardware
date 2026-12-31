@@ -1,0 +1,41 @@
+(version 1)
+(rule "class 0:0"
+  (condition "A.NetClass == 'default' && B.NetClass == 'Default'")
+  (constraint clearance (min 0.1524mm)))
+
+(rule "class 1:1"
+  (condition "A.NetClass == '5 amp' && B.NetClass == '5 amp'")
+  (constraint clearance (min 0.3048mm)))
+
+(rule "class 2:2"
+  (condition "A.NetClass == 'vbat_plus' && B.NetClass == 'vbat_plus'")
+  (constraint clearance (min 0.3048mm)))
+
+(rule "class 3:3"
+  (condition "A.NetClass == '5v' && B.NetClass == '5v'")
+  (constraint clearance (min 0.1524mm)))
+
+(rule "class 4:4"
+  (condition "A.NetClass == 'V_relay' && B.NetClass == 'V_relay'")
+  (constraint clearance (min 0.3048mm)))
+
+(rule "U28 TPD4E05U06 0.5mm-pitch pads"
+  (condition "A.memberOfFootprint('U28') && B.memberOfFootprint('U28')")
+  (constraint clearance (min 0.15mm)))
+
+(rule "U23 BGA clearance"
+  (condition "(A.enclosedByArea('U23_BGA') || B.enclosedByArea('U23_BGA'))")
+  (constraint clearance (min 0.1mm)))
+
+(rule "U23 BGA hole clearance"
+  (condition "(A.enclosedByArea('U23_BGA') || B.enclosedByArea('U23_BGA'))")
+  (constraint hole_clearance (min 0.2mm)))
+
+(rule "U23 BGA USB pair"
+  (condition "(A.enclosedByArea('U23_BGA') || B.enclosedByArea('U23_BGA'))")
+  (constraint diff_pair_gap (min 0.1mm)))
+
+(rule "U23 BGA vias"
+  (condition "A.Type == 'Via' && A.enclosedByArea('U23_BGA')")
+  (constraint via_diameter (min 0.4mm))
+  (constraint hole_size (min 0.2mm)))

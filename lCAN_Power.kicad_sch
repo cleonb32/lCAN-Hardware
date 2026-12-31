@@ -7091,7 +7091,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "NR6028T470M"
+		(property "Value" "ANR6028T470M"
 			(at 283.972 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,6 +7126,39 @@
 		)
 		(property "Description" ""
 			(at 290.83 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 290.83 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ANR6028T470M"
+			(at 290.83 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7427150"
+			(at 290.83 99.06 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7596,7 +7629,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "LCXND6060WHL330MMG"
+		(property "Value" "FNR6028S330MT"
 			(at 346.71 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7631,6 +7664,39 @@
 		)
 		(property "Description" ""
 			(at 342.9 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "cjiang"
+			(at 342.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FNR6028S330MT"
+			(at 342.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C168040"
+			(at 342.9 180.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

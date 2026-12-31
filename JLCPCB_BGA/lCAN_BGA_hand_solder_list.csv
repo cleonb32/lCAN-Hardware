@@ -1,0 +1,7 @@
+﻿Part number,Manufacturer,Designators,Side,Qty per board,Qty for 2 boards,Qty for 10 boards,Buy from,Notes
+MS421R IV03E,Seiko,BAT1,Bottom,1,2,10,Digi-Key,Fit last. Check polarity
+1993763,Phoenix Contact,J10,Top,1,2,10,Mouser,Through hole
+SI-50170-F,Bel Fuse,J13,Top,1,2,10,Digi-Key,Through hole. Order the -F version
+A101CS12VDC,CIT Relay and Switch,"K1,K2,K3,K4",Top,4,8,40,Digi-Key,Through hole
+BTS500801TEAAUMA1,Infineon,"Q1,Q2,Q3,Q4",Bottom,4,8,40,Digi-Key,"Surface mount, back side. Tab is soldered to the board"
+SMFLP24.0 light pipe,,"U14,U15,U25",Top,3,6,30,,"Fitted by hand, not soldered. "

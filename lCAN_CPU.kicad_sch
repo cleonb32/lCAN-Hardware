@@ -570,6 +570,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SMFLP6.0_1"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U14"
+				(at -8.382 -0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SMFLP24.0"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "logic CAN_04_28_2025a:SMFLPX.0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMFLP6.0_1_0_1"
+				(rectangle
+					(start -3.81 1.27)
+					(end 3.81 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 0)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TL3336AF160Q:TL3336AF160Q"
 			(pin_numbers
 				(hide yes)
@@ -30657,12 +30756,13 @@
 		)
 	)
 	(symbol
+		(lib_name "SMFLP6.0_1")
 		(lib_id "LED_Pipe:SMFLP6.0")
 		(at 45.72 204.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -35175,7 +35275,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ICL3232ECBNZ"
+		(property "Value" "MAX3232ESE+T"
 			(at 974.9262 248.3261 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35210,6 +35310,39 @@
 		)
 		(property "Description" ""
 			(at 979.17 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 979.17 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MAX3232ESE+T"
+			(at 979.17 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15846"
+			(at 979.17 215.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35710,7 +35843,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "WST-1205S"
+		(property "Value" "TMB12A05"
 			(at 182.8893 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35745,6 +35878,39 @@
 		)
 		(property "Description" ""
 			(at 177.8 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Jiangsu Huaneng"
+			(at 177.8 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TMB12A05"
+			(at 177.8 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96093"
+			(at 177.8 259.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35934,7 +36100,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "a1b862e0-132b-4d09-9f94-ed67f8e2e4df")
 		(property "Reference" "R71"
 			(at 728.218 236.728 0)
@@ -38298,7 +38464,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -39414,7 +39580,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ASFL1-25.000MHZ-EC-T"
+		(property "Value" "OT1EL89CJI-111YLC-25M"
 			(at 1064.514 476.504 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39448,6 +39614,39 @@
 			)
 		)
 		(property "Description" "XTAL OSC XO 25.0000MHZ HCMOS TTL"
+			(at 1054.1 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YXC"
+			(at 1054.1 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OT1EL89CJI-111YLC-25M"
+			(at 1054.1 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7434915"
 			(at 1054.1 466.09 0)
 			(hide yes)
 			(show_name no)
@@ -40857,7 +41056,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "CD0603-T05C"
+		(property "Value" "CPDUR5V0HE-HF"
 			(at 955.929 291.846 0)
 			(hide yes)
 			(show_name no)
@@ -42447,7 +42646,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "CD0603-T05C"
+		(property "Value" "CPDUR5V0HE-HF"
 			(at 961.009 291.846 0)
 			(hide yes)
 			(show_name no)
@@ -42515,7 +42714,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "e5d76c18-1951-42fd-bd31-7b5898ab5966")
 		(property "Reference" "R83"
 			(at 730.758 277.368 0)
@@ -43729,7 +43928,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TF322P32K7680R"
+		(property "Value" "Q13FC13500004"
 			(at 854.964 458.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43763,6 +43962,39 @@
 			)
 		)
 		(property "Description" "CRYSTAL 32.7680KHZ 12.5PF SMD"
+			(at 853.44 463.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Seiko Epson"
+			(at 853.44 463.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Q13FC13500004"
+			(at 853.44 463.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C32346"
 			(at 853.44 463.55 0)
 			(hide yes)
 			(show_name no)
@@ -43810,7 +44042,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TCAN332G"
+		(property "Value" "TCAN3414DR"
 			(at 695.96 294.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43845,6 +44077,39 @@
 		)
 		(property "Description" ""
 			(at 698.5 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 698.5 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCAN3414DR"
+			(at 698.5 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22396693"
+			(at 698.5 289.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44217,7 +44482,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TCAN332G"
+		(property "Value" "TCAN3414DR"
 			(at 693.42 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44252,6 +44517,39 @@
 		)
 		(property "Description" ""
 			(at 695.96 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 695.96 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCAN3414DR"
+			(at 695.96 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22396693"
+			(at 695.96 248.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

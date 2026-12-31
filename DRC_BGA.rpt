@@ -1,0 +1,824 @@
+** Drc report for lCAN_BGA.kicad_pcb **
+** Created on 2026-12-30T21:23:07 **
+** Report includes: Errors, Warnings **
+
+** Found 54 DRC violations **
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1864 mm)
+    Rule: netclass 'power'; error
+    @(124.3738 mm, 109.7016 mm): Via [LTDC_G3] on F.Cu - B.Cu
+    @(124.0738 mm, 110.3016 mm): Track [GND] on F.Cu, length 0.4243 mm
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1864 mm)
+    Rule: netclass 'power'; error
+    @(121.3738 mm, 106.9016 mm): Via [FMC_A2] on F.Cu - B.Cu
+    @(120.6738 mm, 105.3016 mm): Track [GND] on B.Cu, length 4.1012 mm
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1856 mm)
+    Rule: netclass 'power'; error
+    @(128.2738 mm, 112.5016 mm): Via [GND] on F.Cu - B.Cu
+    @(155.5350 mm, 111.9160 mm): Track [FMC_SDCKE0] on In4.Cu, length 32.0010 mm
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1822 mm)
+    Rule: netclass 'power'; error
+    @(99.6916 mm, 116.7300 mm): Track [OUT3_PWM] on In1.Cu, length 11.2679 mm
+    @(100.2738 mm, 106.4016 mm): Via [+3V3] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1886 mm)
+    Rule: netclass 'power'; error
+    @(121.9738 mm, 111.8016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(136.6570 mm, 111.2130 mm): Track [FMC_A0] on In4.Cu, length 18.7440 mm
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1950 mm)
+    Rule: netclass 'power'; error
+    @(107.5738 mm, 97.9016 mm): Track [LTDC_B5] on In4.Cu, length 0.4243 mm
+    @(108.0738 mm, 97.7016 mm): Via [+3V3] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1640 mm)
+    Rule: netclass 'power'; error
+    @(123.3738 mm, 113.0016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(123.1900 mm, 112.2600 mm): Via [FMC_SDCKE0] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1640 mm)
+    Rule: netclass 'power'; error
+    @(123.3738 mm, 113.0016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(123.1900 mm, 112.2600 mm): Via [FMC_SDCKE0] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1640 mm)
+    Rule: netclass 'power'; error
+    @(123.3738 mm, 113.0016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(123.1900 mm, 112.2600 mm): Via [FMC_SDCKE0] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1640 mm)
+    Rule: netclass 'power'; error
+    @(123.3738 mm, 113.0016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(123.1900 mm, 112.2600 mm): Via [FMC_SDCKE0] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1640 mm)
+    Rule: netclass 'power'; error
+    @(123.3738 mm, 113.0016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(123.1900 mm, 112.2600 mm): Via [FMC_SDCKE0] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1640 mm)
+    Rule: netclass 'power'; error
+    @(123.3738 mm, 113.0016 mm): Via [+3V3] on F.Cu - B.Cu
+    @(123.1900 mm, 112.2600 mm): Via [FMC_SDCKE0] on F.Cu - B.Cu
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(119.7738 mm, 96.8016 mm): Footprint C49
+    @(118.9738 mm, 97.6016 mm): Footprint C42
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(115.7738 mm, 92.8016 mm): Footprint C43
+    @(114.9738 mm, 93.6016 mm): Footprint C48
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(119.7738 mm, 93.6016 mm): Footprint C50
+    @(118.9738 mm, 92.8016 mm): Footprint C45
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(113.6738 mm, 88.5016 mm): Via [/CPU/VCAP] on F.Cu - B.Cu
+    @(113.5738 mm, 88.4016 mm): Via [/CPU/VCAP] on F.Cu - B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(109.2738 mm, 94.8016 mm): Pad 2 [GND] of C61 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(109.6538 mm, 97.6016 mm): Pad 2 [GND] of C51 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(113.3738 mm, 84.6516 mm): Pad 2 [GND] of C62 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(100.3500 mm, 108.0000 mm): Pad 2 [GND] of C69 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(115.5738 mm, 84.6516 mm): Pad 2 [GND] of C105 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(99.5784 mm, 131.4881 mm): Pad 9_3 [GND] of U31 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(98.9284 mm, 131.4881 mm): Pad 9_4 [GND] of U31 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(54.8000 mm, 46.6000 mm): Zone [GND] on F.Cu, priority 3
+    @(118.1738 mm, 90.4016 mm): Pad K15 [GND] of U23 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(115.5738 mm, 86.3516 mm): Pad 1 [+3V3] of C105 on B.Cu
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(125.6738 mm, 91.6516 mm): Pad 1 [+3V3] of C104 on B.Cu
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(109.0738 mm, 98.7516 mm): Pad 1 [+3V3] of C103 on B.Cu
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(113.3738 mm, 86.3516 mm): Pad 1 [/CPU/VCAP] of C62 on B.Cu
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(118.3738 mm, 102.9516 mm): Pad 1 [Net-(U23A-VDDA)] of C99 on B.Cu
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(109.2738 mm, 96.5016 mm): Pad 1 [/CPU/VCAP] of C61 on B.Cu
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(121.3600 mm, 112.6800 mm): Track [/CPU/NRST] on F.Cu, length 0.1697 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(136.3260 mm, 92.9560 mm): Track [+3V3] on F.Cu, length 0.0700 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(136.3800 mm, 98.0200 mm): Track [+3V3] on F.Cu, length 0.0964 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(111.5700 mm, 111.6200 mm): Track [+3V3] on F.Cu, length 0.0764 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(113.1290 mm, 79.5165 mm): Track [/CPU/SD_D1] on In1.Cu, length 0.0851 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.3790 mm, 111.2440 mm): Track [/CPU/QSPI_CLK] on In1.Cu, length 0.0997 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(125.7056 mm, 112.3426 mm): Track [/CPU/UART_CTS] on F.Cu, length 0.0700 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.9738 mm, 87.7257 mm): Track [FMC_A5] on In2.Cu, length 0.0371 mm
+[lib_footprint_mismatch]: Footprint 'STM32H753XIH6_TFBGA240' does not match copy in library 'logic CAN_04_28_2025a'
+    Local override; warning
+    @(117.3738 mm, 95.2016 mm): Footprint U23
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(124.3238 mm, 90.8016 mm): Reference field of C104
+    @(124.5738 mm, 92.0016 mm): Reference field of C52
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(110.4238 mm, 99.6016 mm): Reference field of C103
+    @(110.1738 mm, 98.4016 mm): Reference field of C51
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(118.1738 mm, 92.8016 mm): Reference field of C44
+    @(117.3738 mm, 93.3216 mm): Pad 2 [GND] of C44 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.5738 mm, 92.0016 mm): Reference field of C52
+    @(125.6738 mm, 91.6516 mm): Pad 1 [+3V3] of C104 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7738 mm, 92.8016 mm): Reference field of C45
+    @(120.2938 mm, 93.6016 mm): Pad 1 [+3V3] of C50 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7738 mm, 92.8016 mm): Reference field of C45
+    @(119.2538 mm, 93.6016 mm): Pad 2 [GND] of C50 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.9738 mm, 92.8016 mm): Reference field of C48
+    @(115.7738 mm, 93.3216 mm): Pad 2 [GND] of C43 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.9738 mm, 92.8016 mm): Reference field of C48
+    @(115.7738 mm, 92.2816 mm): Pad 1 [+3V3] of C43 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7738 mm, 97.6016 mm): Reference field of C49
+    @(118.9738 mm, 97.0816 mm): Pad 2 [GND] of C42 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(110.1738 mm, 98.4016 mm): Reference field of C51
+    @(109.0738 mm, 98.7516 mm): Pad 1 [+3V3] of C103 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.2238 mm, 85.5016 mm): Reference field of C105
+    @(113.3738 mm, 84.6516 mm): Pad 2 [GND] of C62 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.2238 mm, 85.5016 mm): Reference field of C105
+    @(113.3738 mm, 86.3516 mm): Pad 1 [/CPU/VCAP] of C62 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7238 mm, 103.8016 mm): Reference field of C99
+    @(120.3738 mm, 102.9516 mm): Pad 1 [/CPU/STM32_ADC_REF] of C57 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7238 mm, 103.8016 mm): Reference field of C99
+    @(120.3738 mm, 104.6516 mm): Pad 2 [GND] of C57 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7738 mm, 97.6016 mm): Reference field of C49
+    @(118.9738 mm, 98.1216 mm): Pad 1 [+3V3] of C42 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 199 Footprint errors **
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(134.2140 mm, 135.4606 mm): Footprint K3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(81.0000 mm, 103.5000 mm): Footprint R104
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(102.6000 mm, 127.9930 mm): Footprint J14
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(188.3363 mm, 111.1985 mm): Footprint Q5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(214.0000 mm, 103.5000 mm): Footprint C100
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(138.1300 mm, 160.6800 mm): Footprint J5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(197.0028 mm, 119.7126 mm): Footprint R1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(118.0000 mm, 123.5000 mm): Footprint C36
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(158.1000 mm, 88.8000 mm): Footprint C81
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.6800 mm, 110.3400 mm): Footprint R21
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(136.5762 mm, 69.6746 mm): Footprint R64
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(91.5268 mm, 62.1206 mm): Footprint J7
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(158.7758 mm, 126.0118 mm): Footprint C3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 64.6200 mm): Footprint R16
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(75.9667 mm, 88.4300 mm): Footprint T2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.6800 mm, 115.4200 mm): Footprint R14
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(113.0000 mm, 132.5000 mm): Footprint R133
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(173.8634 mm, 120.0174 mm): Footprint R2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(136.9500 mm, 81.8100 mm): Footprint C46
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(202.0000 mm, 104.5000 mm): Footprint C91
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.6800 mm, 107.8000 mm): Footprint R20
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(66.7120 mm, 93.3700 mm): Footprint LED3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(155.6000 mm, 106.2000 mm): Footprint C89
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(196.2200 mm, 81.6300 mm): Footprint R40
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(89.0000 mm, 118.0000 mm): Footprint R124
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(187.3000 mm, 97.6400 mm): Footprint R35
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(160.5000 mm, 106.2000 mm): Footprint C87
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(186.0300 mm, 90.0200 mm): Footprint U5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(75.4100 mm, 124.1200 mm): Footprint J13
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(211.0000 mm, 128.5000 mm): Footprint C93
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(75.5600 mm, 94.4600 mm): Footprint R99
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(203.2715 mm, 60.6300 mm): Footprint LED2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(119.7738 mm, 96.8016 mm): Footprint C49
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(168.0000 mm, 67.0000 mm): Footprint R87
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(140.6021 mm, 79.1031 mm): Footprint U18
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(160.5000 mm, 71.0000 mm): Footprint U30
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(101.3972 mm, 114.3786 mm): Footprint C38
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 68.4300 mm): Footprint R18
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(150.7545 mm, 82.3314 mm): Footprint C32
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(114.9738 mm, 88.0016 mm): Footprint C54
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(77.5000 mm, 102.0000 mm): Footprint R103
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(156.5406 mm, 125.9864 mm): Footprint C2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 83.6700 mm): Footprint R53
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(131.4708 mm, 74.8308 mm): Footprint R63
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(137.5922 mm, 72.3670 mm): Footprint R67
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(157.5566 mm, 139.7024 mm): Footprint K4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(114.0900 mm, 160.6500 mm): Footprint J4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(164.5000 mm, 97.5000 mm): Footprint U32
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(105.0294 mm, 113.4896 mm): Footprint Y1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 81.1300 mm): Footprint R48
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(76.6144 mm, 91.6989 mm): Footprint R101
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(68.0978 mm, 86.9974 mm): Footprint R96
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(146.5076 mm, 82.3492 mm): Footprint C26
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(187.9604 mm, 102.3898 mm): Footprint R55
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(167.0000 mm, 60.5000 mm): Footprint S1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(188.6000 mm, 138.7500 mm): Footprint D23
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(210.8650 mm, 119.8000 mm): Footprint U33
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(115.7738 mm, 92.8016 mm): Footprint C43
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(203.2100 mm, 60.6500 mm): Footprint U15
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(91.8900 mm, 99.7400 mm): Footprint R89
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(205.4102 mm, 89.6415 mm): Footprint R49
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(119.7738 mm, 93.6016 mm): Footprint C50
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(192.3800 mm, 96.3700 mm): Footprint R51
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(71.5600 mm, 90.1100 mm): Footprint U26
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(77.5000 mm, 104.5000 mm): Footprint C65
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(194.2266 mm, 124.4599 mm): Footprint D20
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(197.0000 mm, 95.5000 mm): Footprint R11
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(192.3800 mm, 98.9100 mm): Footprint R54
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(183.9345 mm, 117.8813 mm): Footprint R139
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(188.3058 mm, 117.9854 mm): Footprint R140
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(186.0300 mm, 83.6700 mm): Footprint R36
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(216.5900 mm, 113.8900 mm): Footprint R38
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.7300 mm, 64.6200 mm): Footprint C6
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(94.2200 mm, 98.9200 mm): Footprint R90
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.0399 mm, 90.6753 mm): Footprint R32
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(107.4678 mm, 136.8068 mm): Footprint K2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(67.0000 mm, 105.5000 mm): Footprint J12
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(218.0000 mm, 127.0000 mm): Footprint C102
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.7300 mm, 90.0200 mm): Footprint U6
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(73.3500 mm, 93.5400 mm): Footprint C64
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(198.5899 mm, 68.3903 mm): Footprint R13
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(87.0716 mm, 90.1724 mm): Footprint K5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 73.5100 mm): Footprint R31
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(153.9325 mm, 125.1200 mm): Footprint FB1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(214.0581 mm, 90.0200 mm): Footprint J1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(178.9967 mm, 88.1633 mm): Footprint R29
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(84.6400 mm, 74.7400 mm): Footprint K6
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(124.5738 mm, 92.8016 mm): Footprint C52
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(107.5000 mm, 133.5000 mm): Footprint R135
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(80.1120 mm, 60.1740 mm): Footprint U20
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(208.4200 mm, 113.2900 mm): Footprint C92
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(93.5000 mm, 134.5000 mm): Footprint C79
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(196.1900 mm, 83.6700 mm): Footprint R52
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(196.1900 mm, 76.0500 mm): Footprint R30
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(195.8141 mm, 64.6716 mm): Footprint R9
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(205.1500 mm, 128.0000 mm): Footprint L3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(209.1150 mm, 135.9650 mm): Footprint J2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(116.0000 mm, 130.5000 mm): Footprint R134
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(118.9738 mm, 92.8016 mm): Footprint C45
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(204.5212 mm, 120.5254 mm): Footprint D19
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(110.8968 mm, 71.0716 mm): Footprint R82
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(126.5400 mm, 115.3900 mm): Footprint U24
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(66.6700 mm, 93.3650 mm): Footprint U25
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(150.0000 mm, 118.3500 mm): Footprint R4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(183.4900 mm, 97.6400 mm): Footprint R34
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(123.5000 mm, 114.8500 mm): Footprint C40
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(131.5724 mm, 71.9098 mm): Footprint R73
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(109.2738 mm, 95.6516 mm): Footprint C61
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(156.2866 mm, 121.4906 mm): Footprint U1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(105.3011 mm, 115.7383 mm): Footprint C37
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(191.4000 mm, 60.6500 mm): Footprint U14
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(118.9738 mm, 97.6016 mm): Footprint C42
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(163.5000 mm, 65.5000 mm): Footprint R127
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(89.6500 mm, 160.6100 mm): Footprint J3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(162.0600 mm, 160.7100 mm): Footprint J6
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(153.4000 mm, 106.2000 mm): Footprint C88
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(97.5200 mm, 99.6700 mm): Footprint R92
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(117.3738 mm, 95.2016 mm): Footprint U23
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(196.1900 mm, 78.5900 mm): Footprint R45
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(186.5800 mm, 159.2400 mm): Footprint J10
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(130.0300 mm, 115.2000 mm): Footprint C41
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(176.5050 mm, 120.0428 mm): Footprint R19
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(117.3738 mm, 92.8016 mm): Footprint C44
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.0000 mm, 95.5000 mm): Footprint R8
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(145.5000 mm, 124.5000 mm): Footprint R57
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(185.4712 mm, 102.3644 mm): Footprint R56
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(78.4700 mm, 133.6900 mm): Footprint C74
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(73.5000 mm, 100.5000 mm): Footprint C63
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(75.9900 mm, 145.0900 mm): Footprint PZ1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.5300 mm, 73.5800 mm): Footprint C30
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(89.0000 mm, 132.0000 mm): Footprint R128
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(205.8420 mm, 93.8554 mm): Footprint C13
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(73.1240 mm, 81.0030 mm): Footprint J9
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(80.0300 mm, 96.1300 mm): Footprint D17
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(110.1738 mm, 97.6016 mm): Footprint C51
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(94.4122 mm, 72.1130 mm): Footprint R79
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(160.5000 mm, 68.0000 mm): Footprint C78
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(119.0000 mm, 118.5000 mm): Footprint Y2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(129.6000 mm, 119.0300 mm): Footprint C56
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.0704 mm, 120.0174 mm): Footprint R12
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(161.0364 mm, 120.9572 mm): Footprint C1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(187.4270 mm, 63.4770 mm): Footprint R60
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(195.7076 mm, 68.2260 mm): Footprint C5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(84.1252 mm, 138.6356 mm): Footprint K1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(219.2786 mm, 106.0474 mm): Footprint U7
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 78.5900 mm): Footprint R44
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.5140 mm, 71.5034 mm): Footprint C29
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(106.0962 mm, 63.6900 mm): Footprint K7
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(218.0000 mm, 109.7700 mm): Footprint C10
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(125.2224 mm, 70.2080 mm): Footprint J8
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.6800 mm, 112.8800 mm): Footprint R27
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(148.5853 mm, 82.3238 mm): Footprint C31
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(215.3700 mm, 109.8400 mm): Footprint R42
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(214.8336 mm, 106.8094 mm): Footprint R41
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(174.9000 mm, 106.2000 mm): Footprint C80
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(113.3738 mm, 85.5016 mm): Footprint C62
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(170.5000 mm, 67.0000 mm): Footprint R88
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(83.0300 mm, 133.9100 mm): Footprint C73
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(77.5000 mm, 107.0000 mm): Footprint U27
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(90.6400 mm, 135.2400 mm): Footprint R46
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(114.9738 mm, 95.2016 mm): Footprint C47
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(170.8662 mm, 117.6044 mm): Footprint R137
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.6800 mm, 97.6400 mm): Footprint R33
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(120.5000 mm, 114.5000 mm): Footprint C55
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(145.5000 mm, 122.0000 mm): Footprint R50
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(164.5000 mm, 106.2000 mm): Footprint C86
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(115.7738 mm, 97.6016 mm): Footprint C39
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(186.0300 mm, 124.3100 mm): Footprint F1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(174.9200 mm, 59.0000 mm): Footprint J11
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(125.8000 mm, 124.2000 mm): Footprint J15
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(191.9736 mm, 64.6454 mm): Footprint R62
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(191.5100 mm, 60.6300 mm): Footprint LED1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(137.5668 mm, 74.3990 mm): Footprint R65
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.2700 mm, 76.0500 mm): Footprint R39
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(162.9000 mm, 88.8000 mm): Footprint C82
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(72.2529 mm, 86.9012 mm): Footprint R98
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(181.4326 mm, 120.0174 mm): Footprint R26
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(112.5738 mm, 88.0016 mm): Footprint C53
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(75.7432 mm, 60.0226 mm): Footprint C34
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(114.9738 mm, 93.6016 mm): Footprint C48
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(121.3738 mm, 88.0016 mm): Footprint C60
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(110.6400 mm, 119.0000 mm): Footprint C59
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(201.6510 mm, 118.5442 mm): Footprint C98
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(175.5000 mm, 77.5000 mm): Footprint D1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(178.9300 mm, 76.5600 mm): Footprint R5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(131.9830 mm, 143.2880 mm): Footprint C14
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(93.1010 mm, 143.0929 mm): Footprint D7
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(127.6700 mm, 111.1600 mm): Footprint C58
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(115.6466 mm, 60.5000 mm): Footprint R68
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(94.8500 mm, 111.0000 mm): Footprint R119
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(94.8500 mm, 108.5000 mm): Footprint R117
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(160.0000 mm, 135.5000 mm): Footprint C19
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(188.8200 mm, 67.2700 mm): Footprint R17
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(65.8850 mm, 105.5000 mm): Footprint U28
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(188.6600 mm, 78.8700 mm): Footprint R24
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(179.9975 mm, 68.9200 mm): Footprint D2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(103.1280 mm, 141.5720 mm): Footprint U8
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(180.5000 mm, 138.0000 mm): Footprint C22
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(219.0000 mm, 113.5000 mm): Footprint C97
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -22130,7 +22130,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 703.58 267.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22174,7 +22174,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 701.04 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -22185,7 +22185,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 701.04 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -22245,7 +22245,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 703.58 166.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22289,7 +22289,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 701.04 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -22300,7 +22300,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 701.04 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -23273,7 +23273,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 703.58 233.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23317,7 +23317,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 701.04 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -23328,7 +23328,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 701.04 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -28055,7 +28055,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TLV379IDBVT"
+		(property "Value" "TLV333IDBVR"
 			(at 702.056 337.566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28098,7 +28098,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2060139"
+		(property "LCSC" "C473369"
 			(at 701.04 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -34396,7 +34396,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 703.58 196.8499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34440,7 +34440,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 701.04 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -34451,7 +34451,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 701.04 195.58 0)
 			(hide yes)
 			(show_name no)

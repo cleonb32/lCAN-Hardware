@@ -1,0 +1,94 @@
+** Drc report for lCAN_BGA.kicad_pcb **
+** Created on 2026-12-30T21:35:15 **
+** Report includes: Errors, Warnings **
+
+** Found 17 DRC violations **
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'power'; error
+    @(120.3738 mm, 104.6516 mm): Pad 2 [GND] of C57 on B.Cu
+    @(121.1738 mm, 105.4016 mm): Track [Net-(U23A-VDDA)] on B.Cu, length 0.9000 mm
+[clearance]: Clearance violation (netclass 'power' clearance 0.2000 mm; actual 0.1864 mm)
+    Rule: netclass 'power'; error
+    @(127.0738 mm, 109.6016 mm): Track [/CPU/STM32_ADC_REF] on B.Cu, length 4.9497 mm
+    @(124.7738 mm, 108.2016 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(120.0738 mm, 105.6016 mm): Via [GND] on F.Cu - B.Cu
+    @(119.8738 mm, 105.6016 mm): Via [GND] on F.Cu - B.Cu
+[diff_pair_gap_out_of_range]: Differential pair gap out of range (netclass 'Default' (diff pair) minimum gap 0.1524 mm; actual 0.1121 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(109.9738 mm, 88.4016 mm): Track [USB_OTG_HS_D_P] on In4.Cu, length 0.7071 mm
+    @(110.2738 mm, 87.8016 mm): Track [USB_OTG_HS_D_N] on In4.Cu, length 0.4243 mm
+[diff_pair_gap_out_of_range]: Differential pair gap out of range (netclass 'Default' (diff pair) minimum gap 0.1524 mm; actual 0.1121 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(122.4738 mm, 90.0016 mm): Track [USB_OTG_HS_D_P] on F.Cu, length 0.5657 mm
+    @(122.5738 mm, 89.8016 mm): Track [USB_OTG_HS_D_N] on F.Cu, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.9738 mm, 87.7257 mm): Track [FMC_A5] on In2.Cu, length 0.0371 mm
+[lib_footprint_mismatch]: Footprint 'STM32H753XIH6_TFBGA240' does not match copy in library 'logic CAN_04_28_2025a'
+    Local override; warning
+    @(117.3738 mm, 95.2016 mm): Footprint U23
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(124.5738 mm, 92.0016 mm): Reference field of C51
+    @(124.3238 mm, 90.8016 mm): Reference field of C104
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(110.1738 mm, 98.4016 mm): Reference field of C50
+    @(110.4238 mm, 99.6016 mm): Reference field of C103
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(118.9738 mm, 92.8016 mm): Reference field of C44
+    @(118.1738 mm, 93.3216 mm): Pad 2 [GND] of C44 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7738 mm, 96.8016 mm): Reference field of C48
+    @(118.9738 mm, 97.0816 mm): Pad 2 [GND] of C42 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.5738 mm, 92.0016 mm): Reference field of C51
+    @(125.6738 mm, 91.6516 mm): Pad 1 [+3V3] of C104 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(110.1738 mm, 98.4016 mm): Reference field of C50
+    @(109.0738 mm, 98.7516 mm): Pad 1 [+3V3] of C103 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7238 mm, 103.8016 mm): Reference field of C99
+    @(120.3738 mm, 102.9516 mm): Pad 1 [/CPU/STM32_ADC_REF] of C57 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.7238 mm, 103.8016 mm): Reference field of C99
+    @(120.3738 mm, 104.6516 mm): Pad 2 [GND] of C57 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.2238 mm, 85.5016 mm): Reference field of C105
+    @(113.3738 mm, 84.6516 mm): Pad 2 [GND] of C62 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(114.2238 mm, 85.5016 mm): Reference field of C105
+    @(113.3738 mm, 86.3516 mm): Pad 1 [/CPU/VCAP] of C62 on B.Cu
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+    @(54.6000 mm, 37.5900 mm): Zone [GND] on B.Cu, priority 4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.8000 mm, 46.6000 mm): Zone [GND] on F.Cu, priority 3
+    @(54.8000 mm, 46.6000 mm): Zone [GND] on F.Cu, priority 3
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

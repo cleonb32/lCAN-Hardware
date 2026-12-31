@@ -14289,7 +14289,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TF322P32K7680R"
+		(property "Value" "Q13FC13500004"
 			(at 1.2 2.3 0)
 			(layer "F.Fab")
 			(uuid "6316695e-90f0-4e25-97da-62c66637e613")
@@ -14321,6 +14321,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Seiko Epson"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c67a87b-103a-4811-be8a-ab10c09ff372")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Q13FC13500004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f245f71-51f9-4c25-8e63-2f6d3bdd17de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C32346"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6e420ed-8f6c-4d2e-8484-c4b65ff5ffa3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16485,6 +16521,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.8 1.66)
@@ -22845,7 +22882,7 @@
 				)
 			)
 		)
-		(path "/7e09d554-600d-4a37-bf04-a1c8c6df2cff/ec46b012-acef-440b-80d8-1a172893b384")
+		(path "/7e09d554-600d-4a37-bf04-a1c8c6df2cff/b13a4e22-8868-445e-8655-5eaecd03e489")
 		(sheetname "/Input and Output/")
 		(sheetfile "lCAN_IO.kicad_sch")
 		(units
@@ -25585,7 +25622,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "NR6028T470M"
+		(property "Value" "ANR6028T470M"
 			(at -2.032 3.778 0)
 			(layer "F.Fab")
 			(uuid "5cc3f26b-0a00-4433-b449-2081e92630aa")
@@ -25617,6 +25654,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd72d309-f6a7-435a-8868-d90434934f1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ANR6028T470M"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4d7fa1c-3b64-441b-a4aa-c4884faf6f44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7427150"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90dd64b9-f4a8-4b5c-9e2b-7236cb546728")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -27351,6 +27424,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.8 -1.9)
@@ -29215,6 +29289,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.8 1.66)
@@ -35518,7 +35593,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "WST-1205S"
+		(property "Value" "TMB12A05"
 			(at -3.562859 3.81735 0)
 			(layer "F.Fab")
 			(uuid "d879b1e3-fcdb-4d05-8642-47c0d99aedb0")
@@ -35550,6 +35625,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Jiangsu Huaneng"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cf9c12c-6510-48ea-acc2-5d73e40f004c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TMB12A05"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49146bb1-4d85-4d53-918c-cb886ba63712")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C96093"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a0e3c38-c0f9-4ae2-9ea2-16e2b4c35b84")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -37242,7 +37353,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "ASFL1-25.000MHZ-EC-T"
+		(property "Value" "OT1EL89CJI-111YLC-25M"
 			(at -2.54 3.81 0)
 			(layer "F.Fab")
 			(uuid "50b5be9f-2bdc-46ea-b0bf-1d5d2a5b82a6")
@@ -37274,6 +37385,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YXC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee9e5da8-036b-4496-a5d5-67f31bf85f43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "OT1EL89CJI-111YLC-25M"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e24e5a2b-65b6-4e52-a4f2-f909884db9cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7434915"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bb3589a-255f-4f20-bb2e-e660280abbad")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -38660,7 +38807,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TLV379IDBVT"
+		(property "Value" "TLV333IDBVR"
 			(at -2.54 3.81 0)
 			(layer "F.Fab")
 			(uuid "93a201ed-7fdd-4f67-b544-1041c8befc05")
@@ -38696,7 +38843,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2060139"
+		(property "LCSC" "C473369"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47559,7 +47706,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 0.1 -1.9 90)
 			(layer "B.Fab")
 			(uuid "fc21591f-f324-4a33-9384-abb5ad7f26c5")
@@ -47599,7 +47746,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47613,7 +47760,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -50217,7 +50364,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 0.1 -1.9 0)
 			(layer "B.Fab")
 			(uuid "be00e260-4997-4b8e-9519-c34196be86e2")
@@ -50257,7 +50404,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -50271,7 +50418,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54800,7 +54947,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "TCAN332G"
+		(property "Value" "TCAN3414DR"
 			(at -1.27 -0.635 0)
 			(layer "B.Fab")
 			(uuid "df2ff320-4829-4ac8-a696-9f698bc4c75a")
@@ -54834,6 +54981,45 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a631af41-b2f9-4ff7-8ea1-7cb081ea6bd0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "TCAN3414DR"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "29c5a27e-9f00-4bee-ae87-a03283da58ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C22396693"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fc4a7ffb-b2c9-47cd-bb3b-d507e54ac0e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/e62f5adf-039f-4fc3-a6d9-55eed8804d47/eefea658-1d8c-4271-bc28-434c0c3b10ad")
@@ -55352,7 +55538,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -55502,7 +55688,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "ASFL1-50.000MHZ-EC-T"
+		(property "Value" "OT1EL89CJI-111YLC-50M"
 			(at -2.54 -3.81 0)
 			(layer "B.Fab")
 			(uuid "f40ad893-cc21-489b-8514-f136b7741e5f")
@@ -55536,6 +55722,45 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer" "YXC"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cddf95e1-53a8-44e4-99de-3409a4ad9e7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "OT1EL89CJI-111YLC-50M"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8c876573-82d9-428a-a8ed-af1547145da5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C7429728"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0423c620-938b-401f-bc2f-29d82d8bf784")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/b64bc7c4-f5d4-4f8c-aa4f-59ce02ccb8d6/11f14251-1e2f-4322-a9c4-5ae09e850cc0")
@@ -59399,7 +59624,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 0.1 -1.9 0)
 			(layer "B.Fab")
 			(uuid "504967fd-4922-4e9d-af20-f8cff2f2a5d0")
@@ -59439,7 +59664,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -59453,7 +59678,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -59724,7 +59949,7 @@
 				(justify right top mirror)
 			)
 		)
-		(property "Value" "CD0603-T05C"
+		(property "Value" "CPDUR5V0HE-HF"
 			(at -0.635 -1.905 0)
 			(layer "B.Fab")
 			(uuid "7dbc9ffa-f295-4b4c-9e16-7de211a9c51c")
@@ -66006,7 +66231,7 @@
 				(justify right top mirror)
 			)
 		)
-		(property "Value" "CD0603-T05C"
+		(property "Value" "CPDUR5V0HE-HF"
 			(at -0.635 -1.905 0)
 			(layer "B.Fab")
 			(uuid "918ddde3-6a19-4973-a3c5-e46fd988e440")
@@ -71967,7 +72192,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "ICL3232ECBNZ"
+		(property "Value" "MAX3232ESE+T"
 			(at -3.46289 -8.27531 0)
 			(layer "B.Fab")
 			(uuid "2352d4f0-11ab-4bb3-892d-64c8d86680c4")
@@ -72001,6 +72226,45 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fa608fa4-c8c5-4d7d-b500-777dde690e35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "MAX3232ESE+T"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "13ffee9c-61b5-4efe-ba4b-1877478300fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C15846"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a5592b17-35e5-43d7-937d-cd51aa2d3b86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/e62f5adf-039f-4fc3-a6d9-55eed8804d47/8e29acae-a6df-4e41-8bed-f554be457241")
@@ -79439,7 +79703,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -83974,7 +84238,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "PESD3V3L1BAF"
+		(property "Value" "PESD3V3L1BA"
 			(at 0.1 -1.9 0)
 			(layer "B.Fab")
 			(uuid "66d6cab8-d425-4878-b7bd-5e8e431705df")
@@ -84014,7 +84278,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C552512"
+		(property "LCSC" "C51450"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -84028,7 +84292,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "PESD3V3L1BAF"
+		(property "MPN" "PESD3V3L1BA,115"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -85083,7 +85347,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "LCXND6060WHL330MMG"
+		(property "Value" "FNR6028S330MT"
 			(at -2.032 -3.778 180)
 			(layer "B.Fab")
 			(uuid "98436bb9-7bbc-42f4-868b-c4ed6cfd911b")
@@ -85117,6 +85381,45 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer" "cjiang"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bbe19b34-560b-4c36-a096-2d430aefdd7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "FNR6028S330MT"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f5ad529f-5b25-4136-8845-5df784412fd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C168040"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc379654-ebca-4148-a9a6-3dc79aa058c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/c78b745c-ff4a-497f-a980-f15409e0a891/b300b063-789c-45b1-9e37-3f3e4117f19e")
@@ -91046,7 +91349,7 @@
 				(justify right top mirror)
 			)
 		)
-		(property "Value" "TCAN332G"
+		(property "Value" "TCAN3414DR"
 			(at -1.27 -0.635 0)
 			(layer "B.Fab")
 			(uuid "df5d4b86-ccc4-4323-a087-6973467add2a")
@@ -91080,6 +91383,45 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "36161883-5975-49a9-a198-8b949bbd4ccb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "TCAN3414DR"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ea4f37d2-fe44-4309-abac-e526128cd90c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C22396693"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3fe4f77a-16f9-4bd2-8e91-d7da9a425031")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/e62f5adf-039f-4fc3-a6d9-55eed8804d47/fcec2ed0-da5f-4e41-9804-8ba7d678d876")
