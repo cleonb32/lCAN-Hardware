@@ -132,4 +132,15 @@
 		(uuid "7666d64a-622e-440a-aecc-832a8372aa52")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/lCAN.3dshapes/C0402.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
